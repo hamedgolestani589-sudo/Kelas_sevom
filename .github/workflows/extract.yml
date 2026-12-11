@@ -1,13 +1,18 @@
+
 name: Extract Android Project ZIP
 
 on:
   workflow_dispatch:
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: write
 
 jobs:
   extract:
     runs-on: ubuntu-latest
-    permissions:
-      contents: write
 
     steps:
       - name: Get repository
@@ -15,9 +20,21 @@ jobs:
 
       - name: Extract project
         run: |
+          set -e
+
           mkdir -p extracted
           unzip -o kelas_sevom_android_project.zip -d extracted
-          cp -a extracted/. .
+
+          PROJECT_FILE=$(find extracted -name settings.gradle.kts -print -quit)
+
+          if [ -z "$PROJECT_FILE" ]; then
+            echo "Android project files not found!"
+            exit 1
+          fi
+
+          PROJECT_DIR=$(dirname "$PROJECT_FILE")
+          cp -a "$PROJECT_DIR"/. .
+
           rm -rf extracted
           rm -f kelas_sevom_android_project.zip kelas-sevom-final.zip
 
@@ -25,6 +42,12 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
           git add -A
-          git commit -m "Extract Android project files" || echo "No changes"
-          git push
+
+          if ! git diff --cached --quiet; then
+            git commit -m "Extract Android project files"
+            git push
+          else
+            echo "No changes to save"
+          fi
