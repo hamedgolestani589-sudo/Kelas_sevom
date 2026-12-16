@@ -1,0 +1,92 @@
+{
+  "book": "فارسی",
+  "lessonCount": 17,
+  "questionCount": 85,
+  "lessons": [
+    {
+      "lessonNumber": 1,
+      "title": "محلهٔ ما",
+      "file": "lesson-01.json"
+    },
+    {
+      "lessonNumber": 2,
+      "title": "زنگ ورزش",
+      "file": "lesson-02.json"
+    },
+    {
+      "lessonNumber": 3,
+      "title": "آسمان آبی، طبیعت پاک",
+      "file": "lesson-03.json"
+    },
+    {
+      "lessonNumber": 4,
+      "title": "آواز گنجشک",
+      "file": "lesson-04.json"
+    },
+    {
+      "lessonNumber": 5,
+      "title": "بلدرچین و برزگر",
+      "file": "lesson-05.json"
+    },
+    {
+      "lessonNumber": 6,
+      "title": "فداکاران",
+      "file": "lesson-06.json"
+    },
+    {
+      "lessonNumber": 7,
+      "title": "کار نیک",
+      "file": "lesson-07.json"
+    },
+    {
+      "lessonNumber": 8,
+      "title": "پیراهن بهشتی",
+      "file": "lesson-08.json"
+    },
+    {
+      "lessonNumber": 9,
+      "title": "بوی نرگس",
+      "file": "lesson-09.json"
+    },
+    {
+      "lessonNumber": 10,
+      "title": "یار مهربان",
+      "file": "lesson-10.json"
+    },
+    {
+      "lessonNumber": 11,
+      "title": "نویسندهٔ بزرگ",
+      "file": "lesson-11.json"
+    },
+    {
+      "lessonNumber": 12,
+      "title": "ایران عزیز",
+      "file": "lesson-12.json"
+    },
+    {
+      "lessonNumber": 13,
+      "title": "درس آزاد",
+      "file": "lesson-13.json"
+    },
+    {
+      "lessonNumber": 14,
+      "title": "ایران آباد",
+      "file": "lesson-14.json"
+    },
+    {
+      "lessonNumber": 15,
+      "title": "دریا",
+      "file": "lesson-15.json"
+    },
+    {
+      "lessonNumber": 16,
+      "title": "اگر جنگل نباشد",
+      "file": "lesson-16.json"
+    },
+    {
+      "lessonNumber": 17,
+      "title": "چشم‌های آسمان",
+      "file": "lesson-17.json"
+    }
+  ]
+}

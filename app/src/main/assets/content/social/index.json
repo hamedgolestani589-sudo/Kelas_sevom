@@ -1,0 +1,122 @@
+{
+  "book": "مطالعات اجتماعی",
+  "lessonCount": 23,
+  "questionCount": 115,
+  "lessons": [
+    {
+      "lessonNumber": 1,
+      "title": "من به دنیا آمدم",
+      "file": "lesson-01.json"
+    },
+    {
+      "lessonNumber": 2,
+      "title": "من بزرگ‌تر شده‌ام",
+      "file": "lesson-02.json"
+    },
+    {
+      "lessonNumber": 3,
+      "title": "آیا ما مثل هم هستیم؟",
+      "file": "lesson-03.json"
+    },
+    {
+      "lessonNumber": 4,
+      "title": "اعضای خانواده",
+      "file": "lesson-04.json"
+    },
+    {
+      "lessonNumber": 5,
+      "title": "خانواده‌ام را دوست دارم",
+      "file": "lesson-05.json"
+    },
+    {
+      "lessonNumber": 6,
+      "title": "تغییر در خانواده",
+      "file": "lesson-06.json"
+    },
+    {
+      "lessonNumber": 7,
+      "title": "از بزرگ‌ترها قدردانی کنیم",
+      "file": "lesson-07.json"
+    },
+    {
+      "lessonNumber": 8,
+      "title": "چرا با هم همکاری می‌کنیم؟",
+      "file": "lesson-08.json"
+    },
+    {
+      "lessonNumber": 9,
+      "title": "مقررات خانهٔ ما",
+      "file": "lesson-09.json"
+    },
+    {
+      "lessonNumber": 10,
+      "title": "نیازهای خانواده چگونه تأمین می‌شود؟",
+      "file": "lesson-10.json"
+    },
+    {
+      "lessonNumber": 11,
+      "title": "منابع",
+      "file": "lesson-11.json"
+    },
+    {
+      "lessonNumber": 12,
+      "title": "درست مصرف کنیم",
+      "file": "lesson-12.json"
+    },
+    {
+      "lessonNumber": 13,
+      "title": "بازیافت",
+      "file": "lesson-13.json"
+    },
+    {
+      "lessonNumber": 14,
+      "title": "خانه‌ام را دوست دارم",
+      "file": "lesson-14.json"
+    },
+    {
+      "lessonNumber": 15,
+      "title": "خانه‌ها با هم تفاوت دارند",
+      "file": "lesson-15.json"
+    },
+    {
+      "lessonNumber": 16,
+      "title": "خانهٔ شما چه شکلی است؟",
+      "file": "lesson-16.json"
+    },
+    {
+      "lessonNumber": 17,
+      "title": "از خانه محافظت کنیم",
+      "file": "lesson-17.json"
+    },
+    {
+      "lessonNumber": 18,
+      "title": "مدرسهٔ دوست‌داشتنی ما",
+      "file": "lesson-18.json"
+    },
+    {
+      "lessonNumber": 19,
+      "title": "مکان‌های مدرسه را بشناسیم",
+      "file": "lesson-19.json"
+    },
+    {
+      "lessonNumber": 20,
+      "title": "خانهٔ شما کجاست؟",
+      "file": "lesson-20.json"
+    },
+    {
+      "lessonNumber": 21,
+      "title": "جهت‌های اصلی",
+      "file": "lesson-21.json"
+    },
+    {
+      "lessonNumber": 22,
+      "title": "پُست",
+      "file": "lesson-22.json"
+    },
+    {
+      "lessonNumber": 23,
+      "title": "ایمنی در کوچه و خیابان",
+      "file": "lesson-23.json"
+    }
+  ]
+}

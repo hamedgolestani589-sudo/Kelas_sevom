@@ -1,0 +1,107 @@
+{
+  "book": "هدیه‌های آسمانی",
+  "lessonCount": 20,
+  "questionCount": 100,
+  "lessons": [
+    {
+      "lessonNumber": 1,
+      "title": "آستین‌های خالی",
+      "file": "lesson-01.json"
+    },
+    {
+      "lessonNumber": 2,
+      "title": "غروب یک روز بهاری",
+      "file": "lesson-02.json"
+    },
+    {
+      "lessonNumber": 3,
+      "title": "همیشه با من",
+      "file": "lesson-03.json"
+    },
+    {
+      "lessonNumber": 4,
+      "title": "در کاخ نمرود",
+      "file": "lesson-04.json"
+    },
+    {
+      "lessonNumber": 5,
+      "title": "روز دهم",
+      "file": "lesson-05.json"
+    },
+    {
+      "lessonNumber": 6,
+      "title": "بانوی قهرمان",
+      "file": "lesson-06.json"
+    },
+    {
+      "lessonNumber": 7,
+      "title": "بوی بهشت",
+      "file": "lesson-07.json"
+    },
+    {
+      "lessonNumber": 8,
+      "title": "جشن تکلیف",
+      "file": "lesson-08.json"
+    },
+    {
+      "lessonNumber": 9,
+      "title": "گفت‌وگو با خدا",
+      "file": "lesson-09.json"
+    },
+    {
+      "lessonNumber": 10,
+      "title": "ماه مهمانی خدا",
+      "file": "lesson-10.json"
+    },
+    {
+      "lessonNumber": 11,
+      "title": "عید مسلمانان",
+      "file": "lesson-11.json"
+    },
+    {
+      "lessonNumber": 12,
+      "title": "سخن آسمانی",
+      "file": "lesson-12.json"
+    },
+    {
+      "lessonNumber": 13,
+      "title": "انتخاب پروانه",
+      "file": "lesson-13.json"
+    },
+    {
+      "lessonNumber": 14,
+      "title": "اُمّ‌ابیها",
+      "file": "lesson-14.json"
+    },
+    {
+      "lessonNumber": 15,
+      "title": "همسفر ناشناس",
+      "file": "lesson-15.json"
+    },
+    {
+      "lessonNumber": 16,
+      "title": "داناترین مردم",
+      "file": "lesson-16.json"
+    },
+    {
+      "lessonNumber": 17,
+      "title": "خواب شیرین",
+      "file": "lesson-17.json"
+    },
+    {
+      "lessonNumber": 18,
+      "title": "آینهٔ سخنگو",
+      "file": "lesson-18.json"
+    },
+    {
+      "lessonNumber": 19,
+      "title": "گندم از گندم بروید",
+      "file": "lesson-19.json"
+    },
+    {
+      "lessonNumber": 20,
+      "title": "باغ همیشه بهار",
+      "file": "lesson-20.json"
+    }
+  ]
+}

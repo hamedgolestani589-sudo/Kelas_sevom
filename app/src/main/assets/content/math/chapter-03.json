@@ -1,0 +1,407 @@
+{
+  "book": "ریاضی",
+  "chapterNumber": 3,
+  "title": "فصل ۳: عددهای کسری",
+  "source": "بر اساس عنوان‌ها، فعالیت‌ها و مهارت‌های متن کتاب ریاضی پایه سوم؛ سؤال‌ها تألیفی و مفهومی هستند.",
+  "status": "پیش‌نویس آزمون؛ نیازمند بازبینی نهایی آموزگار",
+  "sections": [
+    {
+      "sectionNumber": 1,
+      "title": "کسر"
+    },
+    {
+      "sectionNumber": 2,
+      "title": "کاربرد کسر در اندازه‌گیری"
+    },
+    {
+      "sectionNumber": 3,
+      "title": "تساوی کسرها"
+    },
+    {
+      "sectionNumber": 4,
+      "title": "مقایسهٔ کسرها"
+    }
+  ],
+  "quiz": [
+    {
+      "question": "اگر یک شکل به ۴ قسمت مساوی تقسیم شود و ۱ قسمت رنگ شود، چه کسری رنگ شده است؟",
+      "options": [
+        "۱/۲",
+        "۱/۳",
+        "۱/۴",
+        "۴/۱"
+      ],
+      "answer": 2,
+      "explanation": "یک قسمت از چهار قسمت مساوی برابر ۱/۴ است.",
+      "section": "کسر",
+      "questionNumber": 1,
+      "layout": {
+        "direction": "ltr",
+        "optionNumberPosition": "left",
+        "answerPosition": "right",
+        "digits": "persian"
+      }
+    },
+    {
+      "question": "در کسر ۳/۵، عدد پایین کسر چه چیزی را نشان می‌دهد؟",
+      "options": [
+        "قسمت‌های رنگ‌شده",
+        "تعداد کل قسمت‌های مساوی",
+        "تعداد شکل‌ها",
+        "اندازهٔ شکل"
+      ],
+      "answer": 1,
+      "explanation": "مخرج تعداد کل قسمت‌های مساوی را نشان می‌دهد.",
+      "section": "کسر",
+      "questionNumber": 2,
+      "layout": {
+        "direction": "ltr",
+        "optionNumberPosition": "left",
+        "answerPosition": "right",
+        "digits": "persian"
+      }
+    },
+    {
+      "question": "کدام کسر یعنی دو قسمت از سه قسمت مساوی؟",
+      "options": [
+        "۳/۲",
+        "۲/۳",
+        "۱/۳",
+        "۲/۵"
+      ],
+      "answer": 1,
+      "explanation": "صورت ۲ و مخرج ۳ است؛ یعنی ۲ قسمت از ۳ قسمت.",
+      "section": "کسر",
+      "questionNumber": 3,
+      "layout": {
+        "direction": "ltr",
+        "optionNumberPosition": "left",
+        "answerPosition": "right",
+        "digits": "persian"
+      }
+    },
+    {
+      "question": "یک کیک به ۸ قسمت مساوی تقسیم شده و ۵ قسمت آن خورده شده است. چه کسری خورده شده؟",
+      "options": [
+        "۳/۸",
+        "۵/۸",
+        "۸/۵",
+        "۱/۸"
+      ],
+      "answer": 1,
+      "explanation": "۵ قسمت از ۸ قسمت برابر ۵/۸ است.",
+      "section": "کسر",
+      "questionNumber": 4,
+      "layout": {
+        "direction": "ltr",
+        "optionNumberPosition": "left",
+        "answerPosition": "right",
+        "digits": "persian"
+      }
+    },
+    {
+      "question": "در کسر ۲/۷، صورت کدام عدد است؟",
+      "options": [
+        "۲",
+        "۷",
+        "۹",
+        "۵"
+      ],
+      "answer": 0,
+      "explanation": "عدد بالای خط کسر صورت است و اینجا ۲ است.",
+      "section": "کسر",
+      "questionNumber": 5,
+      "layout": {
+        "direction": "ltr",
+        "optionNumberPosition": "left",
+        "answerPosition": "right",
+        "digits": "persian"
+      }
+    },
+    {
+      "question": "نصف یک متر چند سانتی‌متر است؟",
+      "options": [
+        "۲۵",
+        "۴۰",
+        "۵۰",
+        "۷۵"
+      ],
+      "answer": 2,
+      "explanation": "یک متر ۱۰۰ سانتی‌متر است و نصف آن ۵۰ سانتی‌متر می‌شود.",
+      "section": "کاربرد کسر در اندازه‌گیری",
+      "questionNumber": 6,
+      "layout": {
+        "direction": "ltr",
+        "optionNumberPosition": "left",
+        "answerPosition": "right",
+        "digits": "persian"
+      }
+    },
+    {
+      "question": "یک نوار ۱۲ سانتی‌متری را به ۳ قسمت مساوی تقسیم کنیم، طول هر قسمت چقدر است؟",
+      "options": [
+        "۳",
+        "۴",
+        "۶",
+        "۹"
+      ],
+      "answer": 1,
+      "explanation": "۱۲÷۳=۴ سانتی‌متر.",
+      "section": "کاربرد کسر در اندازه‌گیری",
+      "questionNumber": 7,
+      "layout": {
+        "direction": "ltr",
+        "optionNumberPosition": "left",
+        "answerPosition": "right",
+        "digits": "persian"
+      }
+    },
+    {
+      "question": "یک ساعت چند دقیقه است؟ یک‌ربع ساعت چند دقیقه می‌شود؟",
+      "options": [
+        "۱۰",
+        "۱۵",
+        "۲۰",
+        "۳۰"
+      ],
+      "answer": 1,
+      "explanation": "یک‌ربعِ ۶۰ دقیقه برابر ۱۵ دقیقه است.",
+      "section": "کاربرد کسر در اندازه‌گیری",
+      "questionNumber": 8,
+      "layout": {
+        "direction": "ltr",
+        "optionNumberPosition": "left",
+        "answerPosition": "right",
+        "digits": "persian"
+      }
+    },
+    {
+      "question": "نصف ۲۰ لیتر آب چند لیتر است؟",
+      "options": [
+        "۵",
+        "۱۰",
+        "۱۵",
+        "۲۰"
+      ],
+      "answer": 1,
+      "explanation": "۲۰÷۲=۱۰ لیتر.",
+      "section": "کاربرد کسر در اندازه‌گیری",
+      "questionNumber": 9,
+      "layout": {
+        "direction": "ltr",
+        "optionNumberPosition": "left",
+        "answerPosition": "right",
+        "digits": "persian"
+      }
+    },
+    {
+      "question": "اگر ۱ متر پارچه را به ۴ قسمت مساوی تقسیم کنیم، هر قسمت چه کسری از متر است؟",
+      "options": [
+        "۱/۲",
+        "۱/۳",
+        "۱/۴",
+        "۴/۱"
+      ],
+      "answer": 2,
+      "explanation": "هر قسمت یک‌چهارم متر است.",
+      "section": "کاربرد کسر در اندازه‌گیری",
+      "questionNumber": 10,
+      "layout": {
+        "direction": "ltr",
+        "optionNumberPosition": "left",
+        "answerPosition": "right",
+        "digits": "persian"
+      }
+    },
+    {
+      "question": "کدام کسر با ۱/۲ برابر است؟",
+      "options": [
+        "۱/۴",
+        "۲/۴",
+        "۳/۴",
+        "۱/۳"
+      ],
+      "answer": 1,
+      "explanation": "دو قسمت از چهار قسمت مساوی همان نصف است.",
+      "section": "تساوی کسرها",
+      "questionNumber": 11,
+      "layout": {
+        "direction": "ltr",
+        "optionNumberPosition": "left",
+        "answerPosition": "right",
+        "digits": "persian"
+      }
+    },
+    {
+      "question": "اگر صورت و مخرج ۱/۳ را هر دو در ۲ ضرب کنیم، چه کسری به دست می‌آید؟",
+      "options": [
+        "۲/۳",
+        "۱/۶",
+        "۲/۶",
+        "۳/۲"
+      ],
+      "answer": 2,
+      "explanation": "۱×۲=۲ و ۳×۲=۶؛ کسر ۲/۶ با ۱/۳ برابر است.",
+      "section": "تساوی کسرها",
+      "questionNumber": 12,
+      "layout": {
+        "direction": "ltr",
+        "optionNumberPosition": "left",
+        "answerPosition": "right",
+        "digits": "persian"
+      }
+    },
+    {
+      "question": "کدام گزینه نشان‌دهندهٔ دو کسر مساوی است؟",
+      "options": [
+        "۱/۲ و ۲/۴",
+        "۱/۲ و ۱/۳",
+        "۲/۳ و ۳/۴",
+        "۱/۴ و ۲/۳"
+      ],
+      "answer": 0,
+      "explanation": "۱/۲ و ۲/۴ هر دو نصف یک واحد را نشان می‌دهند.",
+      "section": "تساوی کسرها",
+      "questionNumber": 13,
+      "layout": {
+        "direction": "ltr",
+        "optionNumberPosition": "left",
+        "answerPosition": "right",
+        "digits": "persian"
+      }
+    },
+    {
+      "question": "یک شکل به ۲ قسمت مساوی تقسیم شده و یک قسمت رنگی است. اگر همان شکل به ۶ قسمت مساوی تقسیم شود، چند قسمت باید رنگ شود؟",
+      "options": [
+        "۱",
+        "۲",
+        "۳",
+        "۴"
+      ],
+      "answer": 2,
+      "explanation": "برای نشان دادن نصف از ۶ قسمت، ۳ قسمت رنگ می‌شود.",
+      "section": "تساوی کسرها",
+      "questionNumber": 14,
+      "layout": {
+        "direction": "ltr",
+        "optionNumberPosition": "left",
+        "answerPosition": "right",
+        "digits": "persian"
+      }
+    },
+    {
+      "question": "کدام کسر با ۳/۶ برابر است؟",
+      "options": [
+        "۱/۲",
+        "۱/۳",
+        "۲/۳",
+        "۱/۶"
+      ],
+      "answer": 0,
+      "explanation": "۳/۶ ساده‌شده برابر ۱/۲ است.",
+      "section": "تساوی کسرها",
+      "questionNumber": 15,
+      "layout": {
+        "direction": "ltr",
+        "optionNumberPosition": "left",
+        "answerPosition": "right",
+        "digits": "persian"
+      }
+    },
+    {
+      "question": "کدام کسر بزرگ‌تر است؟",
+      "options": [
+        "۱/۴",
+        "۳/۴",
+        "۲/۴",
+        "همه برابرند"
+      ],
+      "answer": 1,
+      "explanation": "وقتی مخرج‌ها برابرند، کسری با صورت بزرگ‌تر مقدار بیشتری دارد.",
+      "section": "مقایسهٔ کسرها",
+      "questionNumber": 16,
+      "layout": {
+        "direction": "ltr",
+        "optionNumberPosition": "left",
+        "answerPosition": "right",
+        "digits": "persian"
+      }
+    },
+    {
+      "question": "کدام کسر کوچک‌تر است؟",
+      "options": [
+        "۱/۲",
+        "۱/۳",
+        "۱/۴",
+        "۱/۵"
+      ],
+      "answer": 3,
+      "explanation": "وقتی صورت‌ها برابر ۱ هستند، مخرج بزرگ‌تر کسر کوچک‌تری می‌سازد.",
+      "section": "مقایسهٔ کسرها",
+      "questionNumber": 17,
+      "layout": {
+        "direction": "ltr",
+        "optionNumberPosition": "left",
+        "answerPosition": "right",
+        "digits": "persian"
+      }
+    },
+    {
+      "question": "برای مقایسهٔ ۲/۵ و ۴/۵ کدام درست است؟",
+      "options": [
+        "۲/۵ بزرگ‌تر است",
+        "۴/۵ بزرگ‌تر است",
+        "برابرند",
+        "قابل مقایسه نیستند"
+      ],
+      "answer": 1,
+      "explanation": "مخرج‌ها برابرند و ۴ از ۲ بزرگ‌تر است.",
+      "section": "مقایسهٔ کسرها",
+      "questionNumber": 18,
+      "layout": {
+        "direction": "ltr",
+        "optionNumberPosition": "left",
+        "answerPosition": "right",
+        "digits": "persian"
+      }
+    },
+    {
+      "question": "کدام کسر از نصف بیشتر است؟",
+      "options": [
+        "۱/۴",
+        "۲/۶",
+        "۳/۴",
+        "۱/۳"
+      ],
+      "answer": 2,
+      "explanation": "۳/۴ از ۱/۲ بزرگ‌تر است.",
+      "section": "مقایسهٔ کسرها",
+      "questionNumber": 19,
+      "layout": {
+        "direction": "ltr",
+        "optionNumberPosition": "left",
+        "answerPosition": "right",
+        "digits": "persian"
+      }
+    },
+    {
+      "question": "اگر دو نوار هم‌اندازه باشند، کدام رنگ‌شده بیشتر است؟",
+      "options": [
+        "۱/۶",
+        "۱/۳",
+        "۱/۸",
+        "۱/۹"
+      ],
+      "answer": 1,
+      "explanation": "یک‌سوم از یک‌ششم و یک‌هشتم و یک‌نهم بزرگ‌تر است.",
+      "section": "مقایسهٔ کسرها",
+      "questionNumber": 20,
+      "layout": {
+        "direction": "ltr",
+        "optionNumberPosition": "left",
+        "answerPosition": "right",
+        "digits": "persian"
+      }
+    }
+  ]
+}

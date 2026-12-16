@@ -1,0 +1,407 @@
+{
+  "book": "ریاضی",
+  "chapterNumber": 8,
+  "title": "فصل ۸: ضرب عددها",
+  "source": "بر اساس عنوان‌ها، فعالیت‌ها و مهارت‌های متن کتاب ریاضی پایه سوم؛ سؤال‌ها تألیفی و مفهومی هستند.",
+  "status": "پیش‌نویس آزمون؛ نیازمند بازبینی نهایی آموزگار",
+  "sections": [
+    {
+      "sectionNumber": 1,
+      "title": "ضرب در عدد ۱۰"
+    },
+    {
+      "sectionNumber": 2,
+      "title": "ضرب عددهای یک‌رقمی در چندرقمی"
+    },
+    {
+      "sectionNumber": 3,
+      "title": "محاسبهٔ ضرب"
+    },
+    {
+      "sectionNumber": 4,
+      "title": "تقسیم با باقی‌مانده"
+    }
+  ],
+  "quiz": [
+    {
+      "question": "حاصل ۷×۱۰ چیست؟",
+      "options": [
+        "۱۷",
+        "۷۰",
+        "۷۰۰",
+        "۷۰۰۰"
+      ],
+      "answer": 1,
+      "explanation": "۷×۱۰=۷۰.",
+      "section": "ضرب در عدد ۱۰",
+      "questionNumber": 1,
+      "layout": {
+        "direction": "ltr",
+        "optionNumberPosition": "left",
+        "answerPosition": "right",
+        "digits": "persian"
+      }
+    },
+    {
+      "question": "حاصل ۴۳×۱۰ کدام است؟",
+      "options": [
+        "۴۳۰",
+        "۴۰۳",
+        "۴۳",
+        "۴۳۰۰"
+      ],
+      "answer": 0,
+      "explanation": "ضرب عدد در ۱۰، یک صفر به سمت راست عدد اضافه می‌کند.",
+      "section": "ضرب در عدد ۱۰",
+      "questionNumber": 2,
+      "layout": {
+        "direction": "ltr",
+        "optionNumberPosition": "left",
+        "answerPosition": "right",
+        "digits": "persian"
+      }
+    },
+    {
+      "question": "۱۰ دستهٔ ۶تایی چند شیء می‌شود؟",
+      "options": [
+        "۱۶",
+        "۵۰",
+        "۶۰",
+        "۷۰"
+      ],
+      "answer": 2,
+      "explanation": "۱۰×۶=۶۰.",
+      "section": "ضرب در عدد ۱۰",
+      "questionNumber": 3,
+      "layout": {
+        "direction": "ltr",
+        "optionNumberPosition": "left",
+        "answerPosition": "right",
+        "digits": "persian"
+      }
+    },
+    {
+      "question": "حاصل ۲۵۰×۱۰ چیست؟",
+      "options": [
+        "۲۵۰",
+        "۲۵۰۰",
+        "۲۵۰۰۰",
+        "۲۰۵۰"
+      ],
+      "answer": 1,
+      "explanation": "۲۵۰×۱۰=۲۵۰۰.",
+      "section": "ضرب در عدد ۱۰",
+      "questionNumber": 4,
+      "layout": {
+        "direction": "ltr",
+        "optionNumberPosition": "left",
+        "answerPosition": "right",
+        "digits": "persian"
+      }
+    },
+    {
+      "question": "اگر هر بسته ۱۰ مداد داشته باشد، ۹ بسته چند مداد دارد؟",
+      "options": [
+        "۱۹",
+        "۸۰",
+        "۹۰",
+        "۱۰۰"
+      ],
+      "answer": 2,
+      "explanation": "۹×۱۰=۹۰.",
+      "section": "ضرب در عدد ۱۰",
+      "questionNumber": 5,
+      "layout": {
+        "direction": "ltr",
+        "optionNumberPosition": "left",
+        "answerPosition": "right",
+        "digits": "persian"
+      }
+    },
+    {
+      "question": "حاصل ۳×۱۲۴ چیست؟",
+      "options": [
+        "۳۶۲",
+        "۳۷۲",
+        "۳۸۲",
+        "۴۷۲"
+      ],
+      "answer": 1,
+      "explanation": "۱۲۴×۳=۳۷۲.",
+      "section": "ضرب عددهای یک‌رقمی در چندرقمی",
+      "questionNumber": 6,
+      "layout": {
+        "direction": "ltr",
+        "optionNumberPosition": "left",
+        "answerPosition": "right",
+        "digits": "persian"
+      }
+    },
+    {
+      "question": "حاصل ۲×۳۱۵ کدام است؟",
+      "options": [
+        "۶۲۰",
+        "۶۳۰",
+        "۶۴۰",
+        "۶۵۰"
+      ],
+      "answer": 1,
+      "explanation": "۳۱۵×۲=۶۳۰.",
+      "section": "ضرب عددهای یک‌رقمی در چندرقمی",
+      "questionNumber": 7,
+      "layout": {
+        "direction": "ltr",
+        "optionNumberPosition": "left",
+        "answerPosition": "right",
+        "digits": "persian"
+      }
+    },
+    {
+      "question": "۴ جعبه داریم و در هر جعبه ۲۳ مداد است. چند مداد داریم؟",
+      "options": [
+        "۸۲",
+        "۹۲",
+        "۱۰۲",
+        "۱۱۲"
+      ],
+      "answer": 1,
+      "explanation": "۲۳×۴=۹۲.",
+      "section": "ضرب عددهای یک‌رقمی در چندرقمی",
+      "questionNumber": 8,
+      "layout": {
+        "direction": "ltr",
+        "optionNumberPosition": "left",
+        "answerPosition": "right",
+        "digits": "persian"
+      }
+    },
+    {
+      "question": "حاصل ۵×۲۰۶ چیست؟",
+      "options": [
+        "۱۰۳۰",
+        "۱۰۲۰",
+        "۱۰۰۳",
+        "۱۲۰۰"
+      ],
+      "answer": 0,
+      "explanation": "۲۰۶×۵=۱۰۳۰.",
+      "section": "ضرب عددهای یک‌رقمی در چندرقمی",
+      "questionNumber": 9,
+      "layout": {
+        "direction": "ltr",
+        "optionNumberPosition": "left",
+        "answerPosition": "right",
+        "digits": "persian"
+      }
+    },
+    {
+      "question": "حاصل ۷×۱۳۲ کدام است؟",
+      "options": [
+        "۸۲۴",
+        "۹۱۴",
+        "۹۲۴",
+        "۹۳۴"
+      ],
+      "answer": 2,
+      "explanation": "۱۳۲×۷=۹۲۴.",
+      "section": "ضرب عددهای یک‌رقمی در چندرقمی",
+      "questionNumber": 10,
+      "layout": {
+        "direction": "ltr",
+        "optionNumberPosition": "left",
+        "answerPosition": "right",
+        "digits": "persian"
+      }
+    },
+    {
+      "question": "برای محاسبهٔ ۲۴×۳، کدام روش درست است؟",
+      "options": [
+        "۲۰×۳ + ۴×۳",
+        "۲۰+۴+۳",
+        "۲۴+۳",
+        "۲۴−۳"
+      ],
+      "answer": 0,
+      "explanation": "عدد ۲۴ را به ۲۰ و ۴ بخش می‌کنیم و هر بخش را در ۳ ضرب می‌کنیم.",
+      "section": "محاسبهٔ ضرب",
+      "questionNumber": 11,
+      "layout": {
+        "direction": "ltr",
+        "optionNumberPosition": "left",
+        "answerPosition": "right",
+        "digits": "persian"
+      }
+    },
+    {
+      "question": "حاصل ۳۶×۴ چیست؟",
+      "options": [
+        "۱۲۴",
+        "۱۳۴",
+        "۱۴۴",
+        "۱۵۴"
+      ],
+      "answer": 2,
+      "explanation": "۳۶×۴=۱۴۴.",
+      "section": "محاسبهٔ ضرب",
+      "questionNumber": 12,
+      "layout": {
+        "direction": "ltr",
+        "optionNumberPosition": "left",
+        "answerPosition": "right",
+        "digits": "persian"
+      }
+    },
+    {
+      "question": "حاصل ۱۲۵×۸ کدام است؟",
+      "options": [
+        "۸۰۰",
+        "۹۰۰",
+        "۱۰۰۰",
+        "۱۲۰۰"
+      ],
+      "answer": 2,
+      "explanation": "۱۲۵×۸=۱۰۰۰.",
+      "section": "محاسبهٔ ضرب",
+      "questionNumber": 13,
+      "layout": {
+        "direction": "ltr",
+        "optionNumberPosition": "left",
+        "answerPosition": "right",
+        "digits": "persian"
+      }
+    },
+    {
+      "question": "۶ ردیف ۲۴تایی صندلی چند صندلی است؟",
+      "options": [
+        "۱۲۴",
+        "۱۳۴",
+        "۱۴۴",
+        "۱۵۴"
+      ],
+      "answer": 2,
+      "explanation": "۲۴×۶=۱۴۴.",
+      "section": "محاسبهٔ ضرب",
+      "questionNumber": 14,
+      "layout": {
+        "direction": "ltr",
+        "optionNumberPosition": "left",
+        "answerPosition": "right",
+        "digits": "persian"
+      }
+    },
+    {
+      "question": "حاصل ۴۰×۷ چیست؟",
+      "options": [
+        "۲۸",
+        "۲۸۰",
+        "۲۸۰۰",
+        "۴۷"
+      ],
+      "answer": 1,
+      "explanation": "۴×۷=۲۸ و با یک صفر، ۲۸۰ به دست می‌آید.",
+      "section": "محاسبهٔ ضرب",
+      "questionNumber": 15,
+      "layout": {
+        "direction": "ltr",
+        "optionNumberPosition": "left",
+        "answerPosition": "right",
+        "digits": "persian"
+      }
+    },
+    {
+      "question": "اگر ۱۷ مداد را بین ۵ نفر به طور مساوی تقسیم کنیم، به هر نفر چند مداد می‌رسد و چندتا باقی می‌ماند؟",
+      "options": [
+        "۳ و باقی‌مانده ۲",
+        "۲ و باقی‌مانده ۳",
+        "۴ و باقی‌مانده ۱",
+        "۵ و باقی‌مانده ۲"
+      ],
+      "answer": 0,
+      "explanation": "۵×۳=۱۵ و ۱۷−۱۵=۲؛ پس خارج‌قسمت ۳ و باقی‌مانده ۲ است.",
+      "section": "تقسیم با باقی‌مانده",
+      "questionNumber": 16,
+      "layout": {
+        "direction": "ltr",
+        "optionNumberPosition": "left",
+        "answerPosition": "right",
+        "digits": "persian"
+      }
+    },
+    {
+      "question": "در تقسیم ۲۳÷۴، باقی‌مانده چند است؟",
+      "options": [
+        "۱",
+        "۲",
+        "۳",
+        "۴"
+      ],
+      "answer": 2,
+      "explanation": "۴×۵=۲۰ و ۲۳−۲۰=۳؛ باقی‌مانده ۳ است.",
+      "section": "تقسیم با باقی‌مانده",
+      "questionNumber": 17,
+      "layout": {
+        "direction": "ltr",
+        "optionNumberPosition": "left",
+        "answerPosition": "right",
+        "digits": "persian"
+      }
+    },
+    {
+      "question": "کدام تقسیم باقی‌ماندهٔ صفر دارد؟",
+      "options": [
+        "۱۴÷۳",
+        "۱۷÷۵",
+        "۲۴÷۶",
+        "۱۹÷۴"
+      ],
+      "answer": 2,
+      "explanation": "۲۴ بر ۶ بخش‌پذیر است و باقی‌مانده ندارد.",
+      "section": "تقسیم با باقی‌مانده",
+      "questionNumber": 18,
+      "layout": {
+        "direction": "ltr",
+        "optionNumberPosition": "left",
+        "answerPosition": "right",
+        "digits": "persian"
+      }
+    },
+    {
+      "question": "در تقسیم با باقی‌مانده، باقی‌مانده باید چگونه باشد؟",
+      "options": [
+        "بزرگ‌تر از مقسوم‌علیه",
+        "برابر مقسوم‌علیه",
+        "کوچک‌تر از مقسوم‌علیه",
+        "همیشه صفر"
+      ],
+      "answer": 2,
+      "explanation": "باقی‌مانده همیشه از مقسوم‌علیه کوچک‌تر است.",
+      "section": "تقسیم با باقی‌مانده",
+      "questionNumber": 19,
+      "layout": {
+        "direction": "ltr",
+        "optionNumberPosition": "left",
+        "answerPosition": "right",
+        "digits": "persian"
+      }
+    },
+    {
+      "question": "۲۹ مهره را در کیسه‌های ۶تایی می‌گذاریم. چند کیسهٔ کامل پر می‌شود و چند مهره می‌ماند؟",
+      "options": [
+        "۴ کیسه و ۵ مهره",
+        "۵ کیسه و ۴ مهره",
+        "۳ کیسه و ۱۱ مهره",
+        "۶ کیسه و ۰ مهره"
+      ],
+      "answer": 0,
+      "explanation": "۶×۴=۲۴ و ۲۹−۲۴=۵؛ پس ۴ کیسهٔ کامل و ۵ مهره باقی می‌ماند.",
+      "section": "تقسیم با باقی‌مانده",
+      "questionNumber": 20,
+      "layout": {
+        "direction": "ltr",
+        "optionNumberPosition": "left",
+        "answerPosition": "right",
+        "digits": "persian"
+      }
+    }
+  ]
+}

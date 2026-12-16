@@ -1,0 +1,407 @@
+{
+  "book": "ریاضی",
+  "chapterNumber": 7,
+  "title": "فصل ۷: آمار و احتمال",
+  "source": "بر اساس عنوان‌ها، فعالیت‌ها و مهارت‌های متن کتاب ریاضی پایه سوم؛ سؤال‌ها تألیفی و مفهومی هستند.",
+  "status": "پیش‌نویس آزمون؛ نیازمند بازبینی نهایی آموزگار",
+  "sections": [
+    {
+      "sectionNumber": 1,
+      "title": "جدول داده‌ها"
+    },
+    {
+      "sectionNumber": 2,
+      "title": "احتمال"
+    },
+    {
+      "sectionNumber": 3,
+      "title": "نمودار دایره‌ای"
+    },
+    {
+      "sectionNumber": 4,
+      "title": "انتخاب نمودار"
+    }
+  ],
+  "quiz": [
+    {
+      "question": "برای نشان دادن تعداد کتاب‌های خوانده‌شدهٔ چند دانش‌آموز، کدام ابزار مناسب است؟",
+      "options": [
+        "جدول داده‌ها",
+        "خط‌کش",
+        "ساعت",
+        "ترازو"
+      ],
+      "answer": 0,
+      "explanation": "جدول داده‌ها اطلاعات را منظم و قابل مقایسه می‌کند.",
+      "section": "جدول داده‌ها",
+      "questionNumber": 1,
+      "layout": {
+        "direction": "ltr",
+        "optionNumberPosition": "left",
+        "answerPosition": "right",
+        "digits": "persian"
+      }
+    },
+    {
+      "question": "در جدول، تعداد سیب‌های قرمز ۸ و سبز ۵ است. کدام رنگ بیشتر است؟",
+      "options": [
+        "قرمز",
+        "سبز",
+        "برابر",
+        "مشخص نیست"
+      ],
+      "answer": 0,
+      "explanation": "۸ از ۵ بیشتر است.",
+      "section": "جدول داده‌ها",
+      "questionNumber": 2,
+      "layout": {
+        "direction": "ltr",
+        "optionNumberPosition": "left",
+        "answerPosition": "right",
+        "digits": "persian"
+      }
+    },
+    {
+      "question": "اگر در یک جدول، هر خط نشانهٔ یک رأی باشد، ۷ خط نشان‌دهندهٔ چند رأی است؟",
+      "options": [
+        "۵",
+        "۶",
+        "۷",
+        "۸"
+      ],
+      "answer": 2,
+      "explanation": "هر خط یک رأی است؛ پس ۷ خط یعنی ۷ رأی.",
+      "section": "جدول داده‌ها",
+      "questionNumber": 3,
+      "layout": {
+        "direction": "ltr",
+        "optionNumberPosition": "left",
+        "answerPosition": "right",
+        "digits": "persian"
+      }
+    },
+    {
+      "question": "برای پاسخ به پرسش «کدام میوه محبوب‌تر است؟» ابتدا چه کاری انجام می‌دهیم؟",
+      "options": [
+        "جمع‌آوری نظرها",
+        "حدس بدون داده",
+        "پاک کردن جدول",
+        "اندازه‌گیری طول"
+      ],
+      "answer": 0,
+      "explanation": "ابتدا داده‌ها یا نظرها را جمع‌آوری می‌کنیم.",
+      "section": "جدول داده‌ها",
+      "questionNumber": 4,
+      "layout": {
+        "direction": "ltr",
+        "optionNumberPosition": "left",
+        "answerPosition": "right",
+        "digits": "persian"
+      }
+    },
+    {
+      "question": "اگر تعداد دانش‌آموزان علاقه‌مند به فوتبال ۱۲ و شنا ۹ باشد، اختلاف آن‌ها چند نفر است؟",
+      "options": [
+        "۲",
+        "۳",
+        "۴",
+        "۵"
+      ],
+      "answer": 1,
+      "explanation": "۱۲−۹=۳ نفر.",
+      "section": "جدول داده‌ها",
+      "questionNumber": 5,
+      "layout": {
+        "direction": "ltr",
+        "optionNumberPosition": "left",
+        "answerPosition": "right",
+        "digits": "persian"
+      }
+    },
+    {
+      "question": "در کیسه‌ای فقط مهره‌های قرمز وجود دارد. بیرون آوردن مهرهٔ قرمز چه حالتی دارد؟",
+      "options": [
+        "غیرممکن",
+        "ممکن اما کم",
+        "قطعی",
+        "نامعلوم"
+      ],
+      "answer": 2,
+      "explanation": "چون همهٔ مهره‌ها قرمز هستند، این اتفاق قطعی است.",
+      "section": "احتمال",
+      "questionNumber": 6,
+      "layout": {
+        "direction": "ltr",
+        "optionNumberPosition": "left",
+        "answerPosition": "right",
+        "digits": "persian"
+      }
+    },
+    {
+      "question": "اگر در جعبه‌ای هیچ توپ آبی نباشد، بیرون آوردن توپ آبی چه حالتی دارد؟",
+      "options": [
+        "قطعی",
+        "غیرممکن",
+        "حتماً رخ می‌دهد",
+        "بیشتر محتمل"
+      ],
+      "answer": 1,
+      "explanation": "وقتی توپ آبی وجود ندارد، بیرون آوردنش غیرممکن است.",
+      "section": "احتمال",
+      "questionNumber": 7,
+      "layout": {
+        "direction": "ltr",
+        "optionNumberPosition": "left",
+        "answerPosition": "right",
+        "digits": "persian"
+      }
+    },
+    {
+      "question": "در کیسه ۸ مهرهٔ قرمز و ۲ مهرهٔ آبی است. بیرون آوردن کدام رنگ محتمل‌تر است؟",
+      "options": [
+        "قرمز",
+        "آبی",
+        "هر دو برابر",
+        "هیچ‌کدام"
+      ],
+      "answer": 0,
+      "explanation": "تعداد مهره‌های قرمز بیشتر است.",
+      "section": "احتمال",
+      "questionNumber": 8,
+      "layout": {
+        "direction": "ltr",
+        "optionNumberPosition": "left",
+        "answerPosition": "right",
+        "digits": "persian"
+      }
+    },
+    {
+      "question": "پرتاب یک تاس معمولی، آمدن عدد ۷ چه حالتی دارد؟",
+      "options": [
+        "قطعی",
+        "ممکن",
+        "غیرممکن",
+        "بیشتر محتمل"
+      ],
+      "answer": 2,
+      "explanation": "روی تاس معمولی عددهای ۱ تا ۶ هستند؛ ۷ نمی‌آید.",
+      "section": "احتمال",
+      "questionNumber": 9,
+      "layout": {
+        "direction": "ltr",
+        "optionNumberPosition": "left",
+        "answerPosition": "right",
+        "digits": "persian"
+      }
+    },
+    {
+      "question": "اگر هواشناسی احتمال باران را اعلام کند، آیا بارش باران قطعی است؟",
+      "options": [
+        "بله، همیشه",
+        "خیر، احتمال دارد رخ دهد یا ندهد",
+        "باران غیرممکن است",
+        "فقط شب می‌بارد"
+      ],
+      "answer": 1,
+      "explanation": "احتمال به معنی قطعی بودن نیست.",
+      "section": "احتمال",
+      "questionNumber": 10,
+      "layout": {
+        "direction": "ltr",
+        "optionNumberPosition": "left",
+        "answerPosition": "right",
+        "digits": "persian"
+      }
+    },
+    {
+      "question": "نمودار دایره‌ای برای نشان دادن چه چیزی مناسب است؟",
+      "options": [
+        "سهم هر بخش از یک کل",
+        "طول یک خط",
+        "زمان یک مسابقه",
+        "وزن یک جسم"
+      ],
+      "answer": 0,
+      "explanation": "نمودار دایره‌ای سهم بخش‌ها از کل را نمایش می‌دهد.",
+      "section": "نمودار دایره‌ای",
+      "questionNumber": 11,
+      "layout": {
+        "direction": "ltr",
+        "optionNumberPosition": "left",
+        "answerPosition": "right",
+        "digits": "persian"
+      }
+    },
+    {
+      "question": "اگر نصف دایره نشان‌دهندهٔ علاقه‌مندان به فوتبال باشد، چه کسری از کل را نشان می‌دهد؟",
+      "options": [
+        "۱/۴",
+        "۱/۳",
+        "۱/۲",
+        "۳/۴"
+      ],
+      "answer": 2,
+      "explanation": "نصف دایره برابر ۱/۲ کل است.",
+      "section": "نمودار دایره‌ای",
+      "questionNumber": 12,
+      "layout": {
+        "direction": "ltr",
+        "optionNumberPosition": "left",
+        "answerPosition": "right",
+        "digits": "persian"
+      }
+    },
+    {
+      "question": "در یک نمودار دایره‌ای، کل دایره نشان‌دهندهٔ چیست؟",
+      "options": [
+        "یک بخش",
+        "مجموع همهٔ داده‌ها",
+        "کمترین داده",
+        "فقط دادهٔ اول"
+      ],
+      "answer": 1,
+      "explanation": "کل دایره نمایانگر تمام داده‌هاست.",
+      "section": "نمودار دایره‌ای",
+      "questionNumber": 13,
+      "layout": {
+        "direction": "ltr",
+        "optionNumberPosition": "left",
+        "answerPosition": "right",
+        "digits": "persian"
+      }
+    },
+    {
+      "question": "اگر یک‌چهارم نمودار به کتاب داستان اختصاص داشته باشد، چند قسمت از چهار قسمت برابر آن است؟",
+      "options": [
+        "۱",
+        "۲",
+        "۳",
+        "۴"
+      ],
+      "answer": 0,
+      "explanation": "یک‌چهارم یعنی یک قسمت از چهار قسمت برابر.",
+      "section": "نمودار دایره‌ای",
+      "questionNumber": 14,
+      "layout": {
+        "direction": "ltr",
+        "optionNumberPosition": "left",
+        "answerPosition": "right",
+        "digits": "persian"
+      }
+    },
+    {
+      "question": "برای مقایسهٔ سهم گروه‌ها از کل، کدام نمودار مناسب‌تر است؟",
+      "options": [
+        "دایره‌ای",
+        "فقط خط‌کش",
+        "ساعت",
+        "نقشه"
+      ],
+      "answer": 0,
+      "explanation": "نمودار دایره‌ای سهم هر گروه از کل را نشان می‌دهد.",
+      "section": "نمودار دایره‌ای",
+      "questionNumber": 15,
+      "layout": {
+        "direction": "ltr",
+        "optionNumberPosition": "left",
+        "answerPosition": "right",
+        "digits": "persian"
+      }
+    },
+    {
+      "question": "برای نشان دادن تغییر دمای هوا در روزهای هفته، کدام نمودار مناسب است؟",
+      "options": [
+        "نمودار خطی",
+        "نمودار دایره‌ای همیشه",
+        "تصویر بدون عدد",
+        "جدول ضرب"
+      ],
+      "answer": 0,
+      "explanation": "نمودار خطی تغییرات در طول زمان را روشن نشان می‌دهد.",
+      "section": "انتخاب نمودار",
+      "questionNumber": 16,
+      "layout": {
+        "direction": "ltr",
+        "optionNumberPosition": "left",
+        "answerPosition": "right",
+        "digits": "persian"
+      }
+    },
+    {
+      "question": "برای مقایسهٔ تعداد دانش‌آموزان سه کلاس، کدام نمودار مناسب است؟",
+      "options": [
+        "میله‌ای",
+        "نقشه",
+        "ساعت",
+        "خط‌کش"
+      ],
+      "answer": 0,
+      "explanation": "نمودار میله‌ای مقایسهٔ مقدار گروه‌ها را آسان می‌کند.",
+      "section": "انتخاب نمودار",
+      "questionNumber": 17,
+      "layout": {
+        "direction": "ltr",
+        "optionNumberPosition": "left",
+        "answerPosition": "right",
+        "digits": "persian"
+      }
+    },
+    {
+      "question": "اگر بخواهیم سهم هر نوع میوه از کل میوه‌ها را نشان دهیم، کدام نمودار مناسب است؟",
+      "options": [
+        "دایره‌ای",
+        "خطی",
+        "نمودار مسیر",
+        "ساعت"
+      ],
+      "answer": 0,
+      "explanation": "نمودار دایره‌ای سهم هر دسته از کل را نمایش می‌دهد.",
+      "section": "انتخاب نمودار",
+      "questionNumber": 18,
+      "layout": {
+        "direction": "ltr",
+        "optionNumberPosition": "left",
+        "answerPosition": "right",
+        "digits": "persian"
+      }
+    },
+    {
+      "question": "برای انتخاب نمودار مناسب، ابتدا باید به چه چیزی توجه کنیم؟",
+      "options": [
+        "نوع داده و هدف نمایش",
+        "رنگ مورد علاقه",
+        "اندازهٔ کاغذ فقط",
+        "نام دانش‌آموز"
+      ],
+      "answer": 0,
+      "explanation": "نوع داده و چیزی که می‌خواهیم مقایسه یا نشان دهیم، نوع نمودار را مشخص می‌کند.",
+      "section": "انتخاب نمودار",
+      "questionNumber": 19,
+      "layout": {
+        "direction": "ltr",
+        "optionNumberPosition": "left",
+        "answerPosition": "right",
+        "digits": "persian"
+      }
+    },
+    {
+      "question": "کدام نمودار برای نمایش بالا و پایین رفتن مقدار در زمان مناسب‌تر است؟",
+      "options": [
+        "خطی",
+        "دایره‌ای",
+        "شکل هندسی ثابت",
+        "نمودار بدون محور"
+      ],
+      "answer": 0,
+      "explanation": "نمودار خطی روند تغییرات در زمان را نشان می‌دهد.",
+      "section": "انتخاب نمودار",
+      "questionNumber": 20,
+      "layout": {
+        "direction": "ltr",
+        "optionNumberPosition": "left",
+        "answerPosition": "right",
+        "digits": "persian"
+      }
+    }
+  ]
+}

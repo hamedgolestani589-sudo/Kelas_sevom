@@ -1,0 +1,407 @@
+{
+  "book": "ریاضی",
+  "chapterNumber": 1,
+  "title": "فصل ۱: الگوها",
+  "source": "بر اساس عنوان‌ها، فعالیت‌ها و مهارت‌های متن کتاب ریاضی پایه سوم؛ سؤال‌ها تألیفی و مفهومی هستند.",
+  "status": "پیش‌نویس آزمون؛ نیازمند بازبینی نهایی آموزگار",
+  "sections": [
+    {
+      "sectionNumber": 1,
+      "title": "شمارش چندتاچندتا"
+    },
+    {
+      "sectionNumber": 2,
+      "title": "ماشین‌های ورودی‌ـ‌خروجی"
+    },
+    {
+      "sectionNumber": 3,
+      "title": "ساعت در بعدازظهر"
+    },
+    {
+      "sectionNumber": 4,
+      "title": "الگوهای متقارن"
+    }
+  ],
+  "quiz": [
+    {
+      "question": "الگوی ۳، ۶، ۹، ۱۲ با چه عددی ادامه پیدا می‌کند؟",
+      "options": [
+        "۱۴",
+        "۱۵",
+        "۱۶",
+        "۱۸"
+      ],
+      "answer": 1,
+      "explanation": "هر بار ۳ واحد اضافه می‌شود؛ پس عدد بعدی ۱۵ است.",
+      "section": "شمارش چندتاچندتا",
+      "questionNumber": 1,
+      "layout": {
+        "direction": "ltr",
+        "optionNumberPosition": "left",
+        "answerPosition": "right",
+        "digits": "persian"
+      }
+    },
+    {
+      "question": "اگر از ۵، پنج‌تا پنج‌تا جلو برویم، عدد چهارم کدام است؟",
+      "options": [
+        "۱۵",
+        "۲۰",
+        "۲۵",
+        "۳۰"
+      ],
+      "answer": 1,
+      "explanation": "۵، ۱۰، ۱۵، ۲۰؛ عدد چهارم ۲۰ است.",
+      "section": "شمارش چندتاچندتا",
+      "questionNumber": 2,
+      "layout": {
+        "direction": "ltr",
+        "optionNumberPosition": "left",
+        "answerPosition": "right",
+        "digits": "persian"
+      }
+    },
+    {
+      "question": "در شمارش ۲، ۴، ۶، ۸، فاصلهٔ دو عدد پیاپی چند است؟",
+      "options": [
+        "۱",
+        "۲",
+        "۳",
+        "۴"
+      ],
+      "answer": 1,
+      "explanation": "اختلاف هر دو عدد پیاپی ۲ است.",
+      "section": "شمارش چندتاچندتا",
+      "questionNumber": 3,
+      "layout": {
+        "direction": "ltr",
+        "optionNumberPosition": "left",
+        "answerPosition": "right",
+        "digits": "persian"
+      }
+    },
+    {
+      "question": "عددهای ۱۰، ۲۰، ۳۰، ... با چه الگویی زیاد می‌شوند؟",
+      "options": [
+        "۲ تا ۲ تا",
+        "۵ تا ۵ تا",
+        "۱۰ تا ۱۰ تا",
+        "۲۰ تا ۲۰ تا"
+      ],
+      "answer": 2,
+      "explanation": "هر بار ۱۰ واحد به عدد قبلی اضافه می‌شود.",
+      "section": "شمارش چندتاچندتا",
+      "questionNumber": 4,
+      "layout": {
+        "direction": "ltr",
+        "optionNumberPosition": "left",
+        "answerPosition": "right",
+        "digits": "persian"
+      }
+    },
+    {
+      "question": "اگر شمارش پنج‌تا پنج‌تا از ۱۵ شروع شود، عدد بعد از ۳۰ چیست؟",
+      "options": [
+        "۳۱",
+        "۳۵",
+        "۴۰",
+        "۴۵"
+      ],
+      "answer": 1,
+      "explanation": "پس از ۳۰، با افزودن ۵ به ۳۵ می‌رسیم.",
+      "section": "شمارش چندتاچندتا",
+      "questionNumber": 5,
+      "layout": {
+        "direction": "ltr",
+        "optionNumberPosition": "left",
+        "answerPosition": "right",
+        "digits": "persian"
+      }
+    },
+    {
+      "question": "ماشینی هر عدد ورودی را ۴ واحد بیشتر می‌کند. خروجیِ ۷ چیست؟",
+      "options": [
+        "۱۰",
+        "۱۱",
+        "۱۲",
+        "۱۳"
+      ],
+      "answer": 1,
+      "explanation": "۷ + ۴ = ۱۱. گزینهٔ درست باید ۱۱ باشد.",
+      "section": "ماشین‌های ورودی‌ـ‌خروجی",
+      "questionNumber": 6,
+      "layout": {
+        "direction": "ltr",
+        "optionNumberPosition": "left",
+        "answerPosition": "right",
+        "digits": "persian"
+      }
+    },
+    {
+      "question": "در یک ماشین، ورودی ۳ به خروجی ۹ و ورودی ۵ به خروجی ۱۵ تبدیل می‌شود. قانون ماشین چیست؟",
+      "options": [
+        "۲ برابر",
+        "۳ برابر",
+        "۳ واحد بیشتر",
+        "۵ برابر"
+      ],
+      "answer": 1,
+      "explanation": "۳×۳=۹ و ۵×۳=۱۵؛ پس عدد در ۳ ضرب می‌شود.",
+      "section": "ماشین‌های ورودی‌ـ‌خروجی",
+      "questionNumber": 7,
+      "layout": {
+        "direction": "ltr",
+        "optionNumberPosition": "left",
+        "answerPosition": "right",
+        "digits": "persian"
+      }
+    },
+    {
+      "question": "اگر قانون ماشین «۵ واحد کمتر» باشد، خروجیِ ورودی ۱۲ چند است؟",
+      "options": [
+        "۵",
+        "۶",
+        "۷",
+        "۸"
+      ],
+      "answer": 2,
+      "explanation": "۱۲−۵=۷.",
+      "section": "ماشین‌های ورودی‌ـ‌خروجی",
+      "questionNumber": 8,
+      "layout": {
+        "direction": "ltr",
+        "optionNumberPosition": "left",
+        "answerPosition": "right",
+        "digits": "persian"
+      }
+    },
+    {
+      "question": "خروجی ماشینی برای ورودی ۴ برابر ۱۲ است و برای ورودی ۶ برابر ۱۸. خروجی ورودی ۸ چیست؟",
+      "options": [
+        "۲۰",
+        "۲۲",
+        "۲۴",
+        "۲۶"
+      ],
+      "answer": 2,
+      "explanation": "قانون ضرب در ۳ است؛ ۸×۳=۲۴.",
+      "section": "ماشین‌های ورودی‌ـ‌خروجی",
+      "questionNumber": 9,
+      "layout": {
+        "direction": "ltr",
+        "optionNumberPosition": "left",
+        "answerPosition": "right",
+        "digits": "persian"
+      }
+    },
+    {
+      "question": "ماشینی عدد ورودی را دو برابر می‌کند و سپس ۱ واحد می‌افزاید. خروجی ورودی ۵ چیست؟",
+      "options": [
+        "۹",
+        "۱۰",
+        "۱۱",
+        "۱۲"
+      ],
+      "answer": 2,
+      "explanation": "۵×۲=۱۰ و ۱۰+۱=۱۱.",
+      "section": "ماشین‌های ورودی‌ـ‌خروجی",
+      "questionNumber": 10,
+      "layout": {
+        "direction": "ltr",
+        "optionNumberPosition": "left",
+        "answerPosition": "right",
+        "digits": "persian"
+      }
+    },
+    {
+      "question": "ساعت ۲ بعدازظهر در نمایش ۲۴ ساعته چگونه نوشته می‌شود؟",
+      "options": [
+        "۰۲:۰۰",
+        "۱۲:۰۰",
+        "۱۴:۰۰",
+        "۲۴:۰۰"
+      ],
+      "answer": 2,
+      "explanation": "۲ بعدازظهر برابر ساعت ۱۴ در نمایش ۲۴ ساعته است.",
+      "section": "ساعت در بعدازظهر",
+      "questionNumber": 11,
+      "layout": {
+        "direction": "ltr",
+        "optionNumberPosition": "left",
+        "answerPosition": "right",
+        "digits": "persian"
+      }
+    },
+    {
+      "question": "اگر ساعت ۱۵:۰۰ باشد، در نمایش معمولی ساعت چند بعدازظهر است؟",
+      "options": [
+        "۱",
+        "۲",
+        "۳",
+        "۵"
+      ],
+      "answer": 2,
+      "explanation": "۱۵ منهای ۱۲ برابر ۳؛ یعنی ساعت ۳ بعدازظهر.",
+      "section": "ساعت در بعدازظهر",
+      "questionNumber": 12,
+      "layout": {
+        "direction": "ltr",
+        "optionNumberPosition": "left",
+        "answerPosition": "right",
+        "digits": "persian"
+      }
+    },
+    {
+      "question": "یک برنامه ساعت ۱۳:۳۰ آغاز و ساعت ۱۴:۰۰ تمام می‌شود. مدت آن چقدر است؟",
+      "options": [
+        "۱۵ دقیقه",
+        "۳۰ دقیقه",
+        "۴۵ دقیقه",
+        "۶۰ دقیقه"
+      ],
+      "answer": 1,
+      "explanation": "از ۱۳:۳۰ تا ۱۴:۰۰ نیم ساعت، یعنی ۳۰ دقیقه است.",
+      "section": "ساعت در بعدازظهر",
+      "questionNumber": 13,
+      "layout": {
+        "direction": "ltr",
+        "optionNumberPosition": "left",
+        "answerPosition": "right",
+        "digits": "persian"
+      }
+    },
+    {
+      "question": "سه ساعت پس از ۱۴:۰۰ چه ساعتی است؟",
+      "options": [
+        "۱۵:۰۰",
+        "۱۶:۰۰",
+        "۱۷:۰۰",
+        "۱۸:۰۰"
+      ],
+      "answer": 2,
+      "explanation": "۱۴ + ۳ = ۱۷.",
+      "section": "ساعت در بعدازظهر",
+      "questionNumber": 14,
+      "layout": {
+        "direction": "ltr",
+        "optionNumberPosition": "left",
+        "answerPosition": "right",
+        "digits": "persian"
+      }
+    },
+    {
+      "question": "اگر ساعت ۱۶:۱۵ باشد، چند دقیقه از ساعت ۱۶ گذشته است؟",
+      "options": [
+        "۱۰",
+        "۱۵",
+        "۲۰",
+        "۲۵"
+      ],
+      "answer": 1,
+      "explanation": "۱۵ دقیقه از ساعت ۱۶ گذشته است.",
+      "section": "ساعت در بعدازظهر",
+      "questionNumber": 15,
+      "layout": {
+        "direction": "ltr",
+        "optionNumberPosition": "left",
+        "answerPosition": "right",
+        "digits": "persian"
+      }
+    },
+    {
+      "question": "کدام شکل را می‌توان با یک خط به دو نیمهٔ کاملاً هم‌اندازه و هم‌شکل تقسیم کرد؟",
+      "options": [
+        "شکل نامتقارن",
+        "شکل دارای خط تقارن",
+        "هر شکل شکسته",
+        "فقط مستطیل"
+      ],
+      "answer": 1,
+      "explanation": "خط تقارن شکل را به دو نیمهٔ قرینه تقسیم می‌کند.",
+      "section": "الگوهای متقارن",
+      "questionNumber": 16,
+      "layout": {
+        "direction": "ltr",
+        "optionNumberPosition": "left",
+        "answerPosition": "right",
+        "digits": "persian"
+      }
+    },
+    {
+      "question": "اگر یک پروانه از وسط بدنش تا شود و دو بال روی هم قرار گیرند، این ویژگی چه نام دارد؟",
+      "options": [
+        "محیط",
+        "تقارن",
+        "مساحت",
+        "الگوی عددی"
+      ],
+      "answer": 1,
+      "explanation": "دو بال قرینه‌اند و بدن پروانه محور تقارن را نشان می‌دهد.",
+      "section": "الگوهای متقارن",
+      "questionNumber": 17,
+      "layout": {
+        "direction": "ltr",
+        "optionNumberPosition": "left",
+        "answerPosition": "right",
+        "digits": "persian"
+      }
+    },
+    {
+      "question": "در یک شکل، نقطه‌ای در سمت راست محور ۳ خانه فاصله دارد. نقطهٔ قرینه در کدام سمت است؟",
+      "options": [
+        "راست، ۳ خانه",
+        "چپ، ۳ خانه",
+        "راست، ۶ خانه",
+        "روی محور"
+      ],
+      "answer": 1,
+      "explanation": "نقطهٔ قرینه در فاصلهٔ برابر و سمت مخالف محور قرار می‌گیرد.",
+      "section": "الگوهای متقارن",
+      "questionNumber": 18,
+      "layout": {
+        "direction": "ltr",
+        "optionNumberPosition": "left",
+        "answerPosition": "right",
+        "digits": "persian"
+      }
+    },
+    {
+      "question": "کدام حرف بزرگ انگلیسی در شکل چاپی معمولاً یک خط تقارن عمودی دارد؟",
+      "options": [
+        "A",
+        "F",
+        "G",
+        "R"
+      ],
+      "answer": 0,
+      "explanation": "حرف A در شکل معمول چاپی نسبت به خط عمودی متقارن است.",
+      "section": "الگوهای متقارن",
+      "questionNumber": 19,
+      "layout": {
+        "direction": "ltr",
+        "optionNumberPosition": "left",
+        "answerPosition": "right",
+        "digits": "persian"
+      }
+    },
+    {
+      "question": "برای کامل کردن نیمهٔ یک شکل نسبت به محور، باید چه چیزی را رعایت کنیم؟",
+      "options": [
+        "فاصله‌های برابر از محور",
+        "رنگ‌های متفاوت",
+        "اندازه‌های تصادفی",
+        "فقط تعداد نقطه‌ها"
+      ],
+      "answer": 0,
+      "explanation": "هر نقطه باید در سوی دیگر محور با فاصلهٔ برابر قرار گیرد.",
+      "section": "الگوهای متقارن",
+      "questionNumber": 20,
+      "layout": {
+        "direction": "ltr",
+        "optionNumberPosition": "left",
+        "answerPosition": "right",
+        "digits": "persian"
+      }
+    }
+  ]
+}

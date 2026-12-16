@@ -1,0 +1,66 @@
+{
+  "book": "علوم تجربی",
+  "grade": 3,
+  "lessonCount": 14,
+  "questionCount": 70,
+  "questionsPerLesson": 5,
+  "lessons": [
+    {
+      "lessonNumber": 1,
+      "title": "زنگ علوم"
+    },
+    {
+      "lessonNumber": 2,
+      "title": "خوراکی‌ها"
+    },
+    {
+      "lessonNumber": 3,
+      "title": "اندازه‌گیری مواد"
+    },
+    {
+      "lessonNumber": 4,
+      "title": "مواد اطراف ما"
+    },
+    {
+      "lessonNumber": 5,
+      "title": "آب، مادهٔ باارزش"
+    },
+    {
+      "lessonNumber": 6,
+      "title": "زندگی ما و آب"
+    },
+    {
+      "lessonNumber": 7,
+      "title": "نور و مشاهدهٔ اجسام"
+    },
+    {
+      "lessonNumber": 8,
+      "title": "جست‌وجو کنیم و بسازیم"
+    },
+    {
+      "lessonNumber": 9,
+      "title": "نیرو، همه‌جا (۱)"
+    },
+    {
+      "lessonNumber": 10,
+      "title": "نیرو، همه‌جا (۲)"
+    },
+    {
+      "lessonNumber": 11,
+      "title": "بکارید و ببینید"
+    },
+    {
+      "lessonNumber": 12,
+      "title": "هر کدام جای خود (۱)"
+    },
+    {
+      "lessonNumber": 13,
+      "title": "هر کدام جای خود (۲)"
+    },
+    {
+      "lessonNumber": 14,
+      "title": "از گذشته تا آینده"
+    }
+  ],
+  "status": "پیش‌نویس آزمون‌های تألیفی؛ بازبینی آموزشی لازم است"
+}

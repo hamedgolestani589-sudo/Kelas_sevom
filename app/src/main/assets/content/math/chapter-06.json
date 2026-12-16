@@ -1,0 +1,407 @@
+{
+  "book": "ریاضی",
+  "chapterNumber": 6,
+  "title": "فصل ۶: جمع و تفریق",
+  "source": "بر اساس عنوان‌ها، فعالیت‌ها و مهارت‌های متن کتاب ریاضی پایه سوم؛ سؤال‌ها تألیفی و مفهومی هستند.",
+  "status": "پیش‌نویس آزمون؛ نیازمند بازبینی نهایی آموزگار",
+  "sections": [
+    {
+      "sectionNumber": 1,
+      "title": "مقایسهٔ عددها"
+    },
+    {
+      "sectionNumber": 2,
+      "title": "جمع و تفریق"
+    },
+    {
+      "sectionNumber": 3,
+      "title": "جمع در جدول ارزش مکانی"
+    },
+    {
+      "sectionNumber": 4,
+      "title": "تفریق در جدول ارزش مکانی"
+    }
+  ],
+  "quiz": [
+    {
+      "question": "کدام عدد بزرگ‌تر است؟",
+      "options": [
+        "۳۹۸۷",
+        "۳۹۷۸",
+        "۳۸۹۷",
+        "۳۷۹۸"
+      ],
+      "answer": 0,
+      "explanation": "در مقایسه از مرتبهٔ هزارگان و سپس صدگان و دهگان بررسی می‌کنیم؛ ۳۹۸۷ بزرگ‌تر است.",
+      "section": "مقایسهٔ عددها",
+      "questionNumber": 1,
+      "layout": {
+        "direction": "ltr",
+        "optionNumberPosition": "left",
+        "answerPosition": "right",
+        "digits": "persian"
+      }
+    },
+    {
+      "question": "علامت مناسب برای ۴۵۶۷ ... ۴۵۷۶ چیست؟",
+      "options": [
+        ">",
+        "<",
+        "=",
+        "+"
+      ],
+      "answer": 1,
+      "explanation": "هزارگان و صدگان برابرند؛ در دهگان ۶ از ۷ کوچک‌تر است.",
+      "section": "مقایسهٔ عددها",
+      "questionNumber": 2,
+      "layout": {
+        "direction": "ltr",
+        "optionNumberPosition": "left",
+        "answerPosition": "right",
+        "digits": "persian"
+      }
+    },
+    {
+      "question": "کوچک‌ترین عدد کدام است؟",
+      "options": [
+        "۲۴۰۱",
+        "۲۰۴۱",
+        "۲۱۴۰",
+        "۲۴۱۰"
+      ],
+      "answer": 1,
+      "explanation": "عدد ۲۰۴۱ از گزینه‌های دیگر کوچک‌تر است.",
+      "section": "مقایسهٔ عددها",
+      "questionNumber": 3,
+      "layout": {
+        "direction": "ltr",
+        "optionNumberPosition": "left",
+        "answerPosition": "right",
+        "digits": "persian"
+      }
+    },
+    {
+      "question": "عدد ۵۰۹۸ بین کدام دو هزارگان پیاپی قرار دارد؟",
+      "options": [
+        "۳۰۰۰ و ۴۰۰۰",
+        "۴۰۰۰ و ۵۰۰۰",
+        "۵۰۰۰ و ۶۰۰۰",
+        "۶۰۰۰ و ۷۰۰۰"
+      ],
+      "answer": 2,
+      "explanation": "۵۰۹۸ از ۵۰۰۰ بیشتر و از ۶۰۰۰ کمتر است.",
+      "section": "مقایسهٔ عددها",
+      "questionNumber": 4,
+      "layout": {
+        "direction": "ltr",
+        "optionNumberPosition": "left",
+        "answerPosition": "right",
+        "digits": "persian"
+      }
+    },
+    {
+      "question": "اگر رقم صدگان دو عدد برابر باشد، برای مقایسهٔ آن‌ها کدام مرتبه را بعد بررسی می‌کنیم؟",
+      "options": [
+        "یکان",
+        "دهگان",
+        "هزارگان",
+        "ده‌هزارگان"
+      ],
+      "answer": 1,
+      "explanation": "پس از برابر بودن هزارگان و صدگان، دهگان بررسی می‌شود.",
+      "section": "مقایسهٔ عددها",
+      "questionNumber": 5,
+      "layout": {
+        "direction": "ltr",
+        "optionNumberPosition": "left",
+        "answerPosition": "right",
+        "digits": "persian"
+      }
+    },
+    {
+      "question": "حاصل ۲۳۴ + ۱۵۲ چیست؟",
+      "options": [
+        "۳۷۶",
+        "۳۸۶",
+        "۳۹۶",
+        "۴۰۶"
+      ],
+      "answer": 1,
+      "explanation": "۲۳۴ + ۱۵۲ = ۳۸۶.",
+      "section": "جمع و تفریق",
+      "questionNumber": 6,
+      "layout": {
+        "direction": "ltr",
+        "optionNumberPosition": "left",
+        "answerPosition": "right",
+        "digits": "persian"
+      }
+    },
+    {
+      "question": "حاصل ۸۶۵ − ۲۴۳ چیست؟",
+      "options": [
+        "۶۱۲",
+        "۶۲۲",
+        "۶۳۲",
+        "۶۴۲"
+      ],
+      "answer": 1,
+      "explanation": "۸۶۵ − ۲۴۳ = ۶۲۲.",
+      "section": "جمع و تفریق",
+      "questionNumber": 7,
+      "layout": {
+        "direction": "ltr",
+        "optionNumberPosition": "left",
+        "answerPosition": "right",
+        "digits": "persian"
+      }
+    },
+    {
+      "question": "کتابخانه ۲۳۵ کتاب داشت و ۱۲۴ کتاب دیگر خرید. اکنون چند کتاب دارد؟",
+      "options": [
+        "۳۴۹",
+        "۳۵۹",
+        "۳۶۹",
+        "۳۷۹"
+      ],
+      "answer": 1,
+      "explanation": "۲۳۵+۱۲۴=۳۵۹.",
+      "section": "جمع و تفریق",
+      "questionNumber": 8,
+      "layout": {
+        "direction": "ltr",
+        "optionNumberPosition": "left",
+        "answerPosition": "right",
+        "digits": "persian"
+      }
+    },
+    {
+      "question": "در انبار ۷۵۰ مداد بود؛ ۲۳۰ مداد برداشته شد. چند مداد باقی ماند؟",
+      "options": [
+        "۵۱۰",
+        "۵۲۰",
+        "۵۳۰",
+        "۵۴۰"
+      ],
+      "answer": 1,
+      "explanation": "۷۵۰−۲۳۰=۵۲۰.",
+      "section": "جمع و تفریق",
+      "questionNumber": 9,
+      "layout": {
+        "direction": "ltr",
+        "optionNumberPosition": "left",
+        "answerPosition": "right",
+        "digits": "persian"
+      }
+    },
+    {
+      "question": "کدام عملیات برای پیدا کردن اختلاف ۶۴۰ و ۲۱۵ مناسب است؟",
+      "options": [
+        "۶۴۰+۲۱۵",
+        "۶۴۰−۲۱۵",
+        "۶۴۰×۲۱۵",
+        "۶۴۰÷۲۱۵"
+      ],
+      "answer": 1,
+      "explanation": "برای یافتن اختلاف دو مقدار، تفریق می‌کنیم.",
+      "section": "جمع و تفریق",
+      "questionNumber": 10,
+      "layout": {
+        "direction": "ltr",
+        "optionNumberPosition": "left",
+        "answerPosition": "right",
+        "digits": "persian"
+      }
+    },
+    {
+      "question": "در جمع ۲۳۴۵ + ۱۲۳۴، حاصل چند است؟",
+      "options": [
+        "۳۴۷۹",
+        "۳۵۷۹",
+        "۳۶۷۹",
+        "۳۴۶۹"
+      ],
+      "answer": 1,
+      "explanation": "۲۳۴۵+۱۲۳۴=۳۵۷۹؛ پاسخ صحیح گزینهٔ دوم است.",
+      "section": "جمع در جدول ارزش مکانی",
+      "questionNumber": 11,
+      "layout": {
+        "direction": "ltr",
+        "optionNumberPosition": "left",
+        "answerPosition": "right",
+        "digits": "persian"
+      }
+    },
+    {
+      "question": "۳ هزار + ۴ صد + ۲ ده + ۵ یکی چه عددی می‌شود؟",
+      "options": [
+        "۳۴۲۵",
+        "۳۲۴۵",
+        "۳۴۵۲",
+        "۳۴۲۰"
+      ],
+      "answer": 0,
+      "explanation": "ارزش‌های مکانی کنار هم عدد ۳۴۲۵ را می‌سازند.",
+      "section": "جمع در جدول ارزش مکانی",
+      "questionNumber": 12,
+      "layout": {
+        "direction": "ltr",
+        "optionNumberPosition": "left",
+        "answerPosition": "right",
+        "digits": "persian"
+      }
+    },
+    {
+      "question": "در جمع ۱۴۶۰ + ۲۳۲۰، مجموع رقم‌های هزارگان چه ارزشی می‌سازد؟",
+      "options": [
+        "۳۰۰",
+        "۳۰۰۰",
+        "۳۰۰۰؟",
+        "۳۰۰۰۰"
+      ],
+      "answer": 1,
+      "explanation": "۱۰۰۰+۲۰۰۰=۳۰۰۰.",
+      "section": "جمع در جدول ارزش مکانی",
+      "questionNumber": 13,
+      "layout": {
+        "direction": "ltr",
+        "optionNumberPosition": "left",
+        "answerPosition": "right",
+        "digits": "persian"
+      }
+    },
+    {
+      "question": "حاصل ۳۲۰۰ + ۴۵۰ چیست؟",
+      "options": [
+        "۳۵۵۰",
+        "۳۶۵۰",
+        "۳۷۵۰",
+        "۴۶۵۰"
+      ],
+      "answer": 1,
+      "explanation": "۳۲۰۰+۴۵۰=۳۶۵۰.",
+      "section": "جمع در جدول ارزش مکانی",
+      "questionNumber": 14,
+      "layout": {
+        "direction": "ltr",
+        "optionNumberPosition": "left",
+        "answerPosition": "right",
+        "digits": "persian"
+      }
+    },
+    {
+      "question": "برای جمع عددها در جدول ارزش مکانی، رقم‌های هم‌مرتبه را چگونه قرار می‌دهیم؟",
+      "options": [
+        "زیر هم",
+        "کنار هم بدون ترتیب",
+        "از چپ به راست تصادفی",
+        "همه در ستون یکان"
+      ],
+      "answer": 0,
+      "explanation": "یکان زیر یکان، دهگان زیر دهگان و همین‌طور بقیهٔ مرتبه‌ها قرار می‌گیرند.",
+      "section": "جمع در جدول ارزش مکانی",
+      "questionNumber": 15,
+      "layout": {
+        "direction": "ltr",
+        "optionNumberPosition": "left",
+        "answerPosition": "right",
+        "digits": "persian"
+      }
+    },
+    {
+      "question": "حاصل ۴۳۲۱ − ۲۱۰۰ چیست؟",
+      "options": [
+        "۲۱۲۱",
+        "۲۲۲۱",
+        "۲۳۲۱",
+        "۲۲۱۱"
+      ],
+      "answer": 1,
+      "explanation": "۴۳۲۱−۲۱۰۰=۲۲۲۱.",
+      "section": "تفریق در جدول ارزش مکانی",
+      "questionNumber": 16,
+      "layout": {
+        "direction": "ltr",
+        "optionNumberPosition": "left",
+        "answerPosition": "right",
+        "digits": "persian"
+      }
+    },
+    {
+      "question": "در تفریق ۵۰۰۰ − ۱۲۰۰ چه عددی باقی می‌ماند؟",
+      "options": [
+        "۳۶۰۰",
+        "۳۷۰۰",
+        "۳۸۰۰",
+        "۳۹۰۰"
+      ],
+      "answer": 2,
+      "explanation": "۵۰۰۰−۱۲۰۰=۳۸۰۰.",
+      "section": "تفریق در جدول ارزش مکانی",
+      "questionNumber": 17,
+      "layout": {
+        "direction": "ltr",
+        "optionNumberPosition": "left",
+        "answerPosition": "right",
+        "digits": "persian"
+      }
+    },
+    {
+      "question": "حاصل ۳۷۵۰ − ۱۲۵۰ چیست؟",
+      "options": [
+        "۲۴۰۰",
+        "۲۵۰۰",
+        "۲۶۰۰",
+        "۲۷۰۰"
+      ],
+      "answer": 1,
+      "explanation": "۳۷۵۰−۱۲۵۰=۲۵۰۰.",
+      "section": "تفریق در جدول ارزش مکانی",
+      "questionNumber": 18,
+      "layout": {
+        "direction": "ltr",
+        "optionNumberPosition": "left",
+        "answerPosition": "right",
+        "digits": "persian"
+      }
+    },
+    {
+      "question": "برای تفریق عدد بزرگ‌تر از کوچک‌تر، کدام عدد باید ابتدا نوشته شود؟",
+      "options": [
+        "عدد کوچک‌تر",
+        "عدد بزرگ‌تر",
+        "عدد صفر",
+        "هر عددی"
+      ],
+      "answer": 1,
+      "explanation": "در تفریق معمولی، عدد بزرگ‌تر را بالا و عدد کوچک‌تر را پایین می‌نویسیم.",
+      "section": "تفریق در جدول ارزش مکانی",
+      "questionNumber": 19,
+      "layout": {
+        "direction": "ltr",
+        "optionNumberPosition": "left",
+        "answerPosition": "right",
+        "digits": "persian"
+      }
+    },
+    {
+      "question": "اگر از ۲۴۰۰، مقدار ۳۰۰ را کم کنیم، حاصل چیست؟",
+      "options": [
+        "۲۰۰۰",
+        "۲۱۰۰",
+        "۲۲۰۰",
+        "۲۳۰۰"
+      ],
+      "answer": 2,
+      "explanation": "۲۴۰۰−۳۰۰=۲۱۰۰؛ گزینهٔ دوم درست است.",
+      "section": "تفریق در جدول ارزش مکانی",
+      "questionNumber": 20,
+      "layout": {
+        "direction": "ltr",
+        "optionNumberPosition": "left",
+        "answerPosition": "right",
+        "digits": "persian"
+      }
+    }
+  ]
+}

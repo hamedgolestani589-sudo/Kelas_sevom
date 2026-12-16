@@ -1,0 +1,407 @@
+{
+  "book": "ریاضی",
+  "chapterNumber": 4,
+  "title": "فصل ۴: ضرب و تقسیم",
+  "source": "بر اساس عنوان‌ها، فعالیت‌ها و مهارت‌های متن کتاب ریاضی پایه سوم؛ سؤال‌ها تألیفی و مفهومی هستند.",
+  "status": "پیش‌نویس آزمون؛ نیازمند بازبینی نهایی آموزگار",
+  "sections": [
+    {
+      "sectionNumber": 1,
+      "title": "ضرب"
+    },
+    {
+      "sectionNumber": 2,
+      "title": "ضرب عددهای یک‌رقمی"
+    },
+    {
+      "sectionNumber": 3,
+      "title": "خاصیت‌های ضرب"
+    },
+    {
+      "sectionNumber": 4,
+      "title": "تقسیم"
+    }
+  ],
+  "quiz": [
+    {
+      "question": "۴ بسته داریم و در هر بسته ۳ مداد است. روی هم چند مداد داریم؟",
+      "options": [
+        "۷",
+        "۹",
+        "۱۲",
+        "۱۵"
+      ],
+      "answer": 2,
+      "explanation": "۴×۳=۱۲ مداد.",
+      "section": "ضرب",
+      "questionNumber": 1,
+      "layout": {
+        "direction": "ltr",
+        "optionNumberPosition": "left",
+        "answerPosition": "right",
+        "digits": "persian"
+      }
+    },
+    {
+      "question": "کدام جمع تکراری با ۵×۳ برابر است؟",
+      "options": [
+        "۵+۵+۵",
+        "۳+۳",
+        "۵+۳",
+        "۵+۵"
+      ],
+      "answer": 0,
+      "explanation": "۵×۳ یعنی سه دستهٔ ۵تایی؛ ۵+۵+۵.",
+      "section": "ضرب",
+      "questionNumber": 2,
+      "layout": {
+        "direction": "ltr",
+        "optionNumberPosition": "left",
+        "answerPosition": "right",
+        "digits": "persian"
+      }
+    },
+    {
+      "question": "۶ ردیف صندلی داریم و در هر ردیف ۴ صندلی است. تعداد صندلی‌ها چندتاست؟",
+      "options": [
+        "۱۰",
+        "۲۰",
+        "۲۴",
+        "۲۸"
+      ],
+      "answer": 2,
+      "explanation": "۶×۴=۲۴.",
+      "section": "ضرب",
+      "questionNumber": 3,
+      "layout": {
+        "direction": "ltr",
+        "optionNumberPosition": "left",
+        "answerPosition": "right",
+        "digits": "persian"
+      }
+    },
+    {
+      "question": "حاصل ۷×۲ کدام است؟",
+      "options": [
+        "۹",
+        "۱۲",
+        "۱۴",
+        "۱۶"
+      ],
+      "answer": 2,
+      "explanation": "۷ دستهٔ دوتایی برابر ۱۴ است.",
+      "section": "ضرب",
+      "questionNumber": 4,
+      "layout": {
+        "direction": "ltr",
+        "optionNumberPosition": "left",
+        "answerPosition": "right",
+        "digits": "persian"
+      }
+    },
+    {
+      "question": "اگر ۳ جعبه هرکدام ۸ توپ داشته باشند، چند توپ داریم؟",
+      "options": [
+        "۱۱",
+        "۱۸",
+        "۲۱",
+        "۲۴"
+      ],
+      "answer": 3,
+      "explanation": "۳×۸=۲۴ توپ.",
+      "section": "ضرب",
+      "questionNumber": 5,
+      "layout": {
+        "direction": "ltr",
+        "optionNumberPosition": "left",
+        "answerPosition": "right",
+        "digits": "persian"
+      }
+    },
+    {
+      "question": "حاصل ۸×۶ چیست؟",
+      "options": [
+        "۴۲",
+        "۴۶",
+        "۴۸",
+        "۵۴"
+      ],
+      "answer": 2,
+      "explanation": "۸×۶=۴۸.",
+      "section": "ضرب عددهای یک‌رقمی",
+      "questionNumber": 6,
+      "layout": {
+        "direction": "ltr",
+        "optionNumberPosition": "left",
+        "answerPosition": "right",
+        "digits": "persian"
+      }
+    },
+    {
+      "question": "حاصل ۹×۷ کدام است؟",
+      "options": [
+        "۵۶",
+        "۶۳",
+        "۷۲",
+        "۷۹"
+      ],
+      "answer": 1,
+      "explanation": "۹×۷=۶۳.",
+      "section": "ضرب عددهای یک‌رقمی",
+      "questionNumber": 7,
+      "layout": {
+        "direction": "ltr",
+        "optionNumberPosition": "left",
+        "answerPosition": "right",
+        "digits": "persian"
+      }
+    },
+    {
+      "question": "۵×۴ برابر با کدام جمع است؟",
+      "options": [
+        "۴+۴+۴+۴+۴",
+        "۵+۴",
+        "۵+۵+۵",
+        "۴+۵+۵"
+      ],
+      "answer": 0,
+      "explanation": "۵×۴ یعنی پنج گروه چهارتایی.",
+      "section": "ضرب عددهای یک‌رقمی",
+      "questionNumber": 8,
+      "layout": {
+        "direction": "ltr",
+        "optionNumberPosition": "left",
+        "answerPosition": "right",
+        "digits": "persian"
+      }
+    },
+    {
+      "question": "اگر هر دانش‌آموز ۳ دفتر داشته باشد، ۷ دانش‌آموز چند دفتر دارند؟",
+      "options": [
+        "۱۰",
+        "۱۸",
+        "۲۱",
+        "۲۴"
+      ],
+      "answer": 2,
+      "explanation": "۷×۳=۲۱ دفتر.",
+      "section": "ضرب عددهای یک‌رقمی",
+      "questionNumber": 9,
+      "layout": {
+        "direction": "ltr",
+        "optionNumberPosition": "left",
+        "answerPosition": "right",
+        "digits": "persian"
+      }
+    },
+    {
+      "question": "حاصل ۶×۶ چیست؟",
+      "options": [
+        "۳۰",
+        "۳۲",
+        "۳۶",
+        "۴۲"
+      ],
+      "answer": 2,
+      "explanation": "۶×۶=۳۶.",
+      "section": "ضرب عددهای یک‌رقمی",
+      "questionNumber": 10,
+      "layout": {
+        "direction": "ltr",
+        "optionNumberPosition": "left",
+        "answerPosition": "right",
+        "digits": "persian"
+      }
+    },
+    {
+      "question": "حاصل ۴×۳ با کدام عبارت برابر است؟",
+      "options": [
+        "۳×۴",
+        "۴+۳",
+        "۴−۳",
+        "۴÷۳"
+      ],
+      "answer": 0,
+      "explanation": "در ضرب، جابه‌جایی عامل‌ها حاصل را تغییر نمی‌دهد.",
+      "section": "خاصیت‌های ضرب",
+      "questionNumber": 11,
+      "layout": {
+        "direction": "ltr",
+        "optionNumberPosition": "left",
+        "answerPosition": "right",
+        "digits": "persian"
+      }
+    },
+    {
+      "question": "حاصل ۵×۱ چیست؟",
+      "options": [
+        "۰",
+        "۱",
+        "۵",
+        "۶"
+      ],
+      "answer": 2,
+      "explanation": "ضرب هر عدد در ۱ برابر خود آن عدد است.",
+      "section": "خاصیت‌های ضرب",
+      "questionNumber": 12,
+      "layout": {
+        "direction": "ltr",
+        "optionNumberPosition": "left",
+        "answerPosition": "right",
+        "digits": "persian"
+      }
+    },
+    {
+      "question": "حاصل ۹×۰ چیست؟",
+      "options": [
+        "۰",
+        "۱",
+        "۹",
+        "۹۰"
+      ],
+      "answer": 0,
+      "explanation": "ضرب هر عدد در صفر برابر صفر است.",
+      "section": "خاصیت‌های ضرب",
+      "questionNumber": 13,
+      "layout": {
+        "direction": "ltr",
+        "optionNumberPosition": "left",
+        "answerPosition": "right",
+        "digits": "persian"
+      }
+    },
+    {
+      "question": "کدام عبارت با ۲×(۳+۴) برابر است؟",
+      "options": [
+        "۲×۳ + ۲×۴",
+        "۲+۳×۴",
+        "۲×۳+۴",
+        "۲×۴−۳"
+      ],
+      "answer": 0,
+      "explanation": "در خاصیت توزیع‌پذیری، ۲ در هر دو جمله ضرب می‌شود.",
+      "section": "خاصیت‌های ضرب",
+      "questionNumber": 14,
+      "layout": {
+        "direction": "ltr",
+        "optionNumberPosition": "left",
+        "answerPosition": "right",
+        "digits": "persian"
+      }
+    },
+    {
+      "question": "حاصل ۳×۵ و ۵×۳ چگونه‌اند؟",
+      "options": [
+        "اولی بزرگ‌تر است",
+        "دومی بزرگ‌تر است",
+        "برابرند",
+        "هر دو صفرند"
+      ],
+      "answer": 2,
+      "explanation": "با جابه‌جایی عامل‌ها حاصل ضرب تغییر نمی‌کند.",
+      "section": "خاصیت‌های ضرب",
+      "questionNumber": 15,
+      "layout": {
+        "direction": "ltr",
+        "optionNumberPosition": "left",
+        "answerPosition": "right",
+        "digits": "persian"
+      }
+    },
+    {
+      "question": "۱۲ شکلات را بین ۳ نفر به طور مساوی تقسیم کنیم، سهم هر نفر چندتاست؟",
+      "options": [
+        "۳",
+        "۴",
+        "۵",
+        "۶"
+      ],
+      "answer": 1,
+      "explanation": "۱۲÷۳=۴.",
+      "section": "تقسیم",
+      "questionNumber": 16,
+      "layout": {
+        "direction": "ltr",
+        "optionNumberPosition": "left",
+        "answerPosition": "right",
+        "digits": "persian"
+      }
+    },
+    {
+      "question": "حاصل ۲۰÷۵ چیست؟",
+      "options": [
+        "۲",
+        "۳",
+        "۴",
+        "۵"
+      ],
+      "answer": 2,
+      "explanation": "۵×۴=۲۰، پس ۲۰÷۵=۴.",
+      "section": "تقسیم",
+      "questionNumber": 17,
+      "layout": {
+        "direction": "ltr",
+        "optionNumberPosition": "left",
+        "answerPosition": "right",
+        "digits": "persian"
+      }
+    },
+    {
+      "question": "۲۴ مداد را در بسته‌های ۶تایی قرار می‌دهیم. چند بسته لازم است؟",
+      "options": [
+        "۳",
+        "۴",
+        "۵",
+        "۶"
+      ],
+      "answer": 1,
+      "explanation": "۲۴÷۶=۴ بسته.",
+      "section": "تقسیم",
+      "questionNumber": 18,
+      "layout": {
+        "direction": "ltr",
+        "optionNumberPosition": "left",
+        "answerPosition": "right",
+        "digits": "persian"
+      }
+    },
+    {
+      "question": "کدام ضرب به تقسیم ۱۸÷۳ کمک می‌کند؟",
+      "options": [
+        "۳×۶=۱۸",
+        "۳×۳=۹",
+        "۳×۸=۲۴",
+        "۱۸×۳=۵۴"
+      ],
+      "answer": 0,
+      "explanation": "چون ۳×۶=۱۸، خارج‌قسمت ۶ است.",
+      "section": "تقسیم",
+      "questionNumber": 19,
+      "layout": {
+        "direction": "ltr",
+        "optionNumberPosition": "left",
+        "answerPosition": "right",
+        "digits": "persian"
+      }
+    },
+    {
+      "question": "۱۵ سیب را بین ۵ سبد به طور مساوی می‌گذاریم. در هر سبد چند سیب قرار می‌گیرد؟",
+      "options": [
+        "۲",
+        "۳",
+        "۴",
+        "۵"
+      ],
+      "answer": 1,
+      "explanation": "۱۵÷۵=۳.",
+      "section": "تقسیم",
+      "questionNumber": 20,
+      "layout": {
+        "direction": "ltr",
+        "optionNumberPosition": "left",
+        "answerPosition": "right",
+        "digits": "persian"
+      }
+    }
+  ]
+}

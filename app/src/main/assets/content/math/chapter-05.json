@@ -1,0 +1,407 @@
+{
+  "book": "ریاضی",
+  "chapterNumber": 5,
+  "title": "فصل ۵: محیط و مساحت",
+  "source": "بر اساس عنوان‌ها، فعالیت‌ها و مهارت‌های متن کتاب ریاضی پایه سوم؛ سؤال‌ها تألیفی و مفهومی هستند.",
+  "status": "پیش‌نویس آزمون؛ نیازمند بازبینی نهایی آموزگار",
+  "sections": [
+    {
+      "sectionNumber": 1,
+      "title": "خط، نیم‌خط و پاره‌خط"
+    },
+    {
+      "sectionNumber": 2,
+      "title": "محیط"
+    },
+    {
+      "sectionNumber": 3,
+      "title": "اندازهٔ سطح"
+    },
+    {
+      "sectionNumber": 4,
+      "title": "واحد اندازه‌گیری سطح"
+    }
+  ],
+  "quiz": [
+    {
+      "question": "کدام شکل دو نقطهٔ پایانی دارد؟",
+      "options": [
+        "خط",
+        "نیم‌خط",
+        "پاره‌خط",
+        "دایره"
+      ],
+      "answer": 2,
+      "explanation": "پاره‌خط بین دو نقطهٔ پایانی محدود است.",
+      "section": "خط، نیم‌خط و پاره‌خط",
+      "questionNumber": 1,
+      "layout": {
+        "direction": "ltr",
+        "optionNumberPosition": "left",
+        "answerPosition": "right",
+        "digits": "persian"
+      }
+    },
+    {
+      "question": "نیم‌خط چند نقطهٔ پایانی دارد؟",
+      "options": [
+        "صفر",
+        "یک",
+        "دو",
+        "سه"
+      ],
+      "answer": 1,
+      "explanation": "نیم‌خط از یک نقطه آغاز می‌شود و در یک جهت ادامه می‌یابد.",
+      "section": "خط، نیم‌خط و پاره‌خط",
+      "questionNumber": 2,
+      "layout": {
+        "direction": "ltr",
+        "optionNumberPosition": "left",
+        "answerPosition": "right",
+        "digits": "persian"
+      }
+    },
+    {
+      "question": "خط راست در دو جهت چگونه ادامه پیدا می‌کند؟",
+      "options": [
+        "تا نقطهٔ دوم",
+        "فقط به راست",
+        "در هر دو جهت",
+        "به شکل دایره"
+      ],
+      "answer": 2,
+      "explanation": "خط راست در هر دو جهت بی‌پایان ادامه دارد.",
+      "section": "خط، نیم‌خط و پاره‌خط",
+      "questionNumber": 3,
+      "layout": {
+        "direction": "ltr",
+        "optionNumberPosition": "left",
+        "answerPosition": "right",
+        "digits": "persian"
+      }
+    },
+    {
+      "question": "برای نشان دادن فاصلهٔ مستقیم بین دو نقطه از چه چیزی استفاده می‌کنیم؟",
+      "options": [
+        "پاره‌خط",
+        "نیم‌دایره",
+        "زاویه",
+        "سطح"
+      ],
+      "answer": 0,
+      "explanation": "پاره‌خط فاصلهٔ مستقیم بین دو نقطه را نشان می‌دهد.",
+      "section": "خط، نیم‌خط و پاره‌خط",
+      "questionNumber": 4,
+      "layout": {
+        "direction": "ltr",
+        "optionNumberPosition": "left",
+        "answerPosition": "right",
+        "digits": "persian"
+      }
+    },
+    {
+      "question": "کدام مورد نمونهٔ نیم‌خط است؟",
+      "options": [
+        "خط‌کش با دو سر مشخص",
+        "پرتوی نور از چراغ در یک جهت",
+        "دایرهٔ ساعت",
+        "سطح میز"
+      ],
+      "answer": 1,
+      "explanation": "پرتو از یک مبدأ آغاز می‌شود و در یک جهت ادامه می‌یابد.",
+      "section": "خط، نیم‌خط و پاره‌خط",
+      "questionNumber": 5,
+      "layout": {
+        "direction": "ltr",
+        "optionNumberPosition": "left",
+        "answerPosition": "right",
+        "digits": "persian"
+      }
+    },
+    {
+      "question": "محیط مربعی با ضلع ۵ سانتی‌متر چقدر است؟",
+      "options": [
+        "۱۰",
+        "۱۵",
+        "۲۰",
+        "۲۵"
+      ],
+      "answer": 2,
+      "explanation": "محیط مربع ۴×۵=۲۰ سانتی‌متر است.",
+      "section": "محیط",
+      "questionNumber": 6,
+      "layout": {
+        "direction": "ltr",
+        "optionNumberPosition": "left",
+        "answerPosition": "right",
+        "digits": "persian"
+      }
+    },
+    {
+      "question": "محیط مستطیلی با طول ۶ و عرض ۳ سانتی‌متر چقدر است؟",
+      "options": [
+        "۹",
+        "۱۲",
+        "۱۸",
+        "۲۴"
+      ],
+      "answer": 2,
+      "explanation": "۲×(۶+۳)=۱۸ سانتی‌متر.",
+      "section": "محیط",
+      "questionNumber": 7,
+      "layout": {
+        "direction": "ltr",
+        "optionNumberPosition": "left",
+        "answerPosition": "right",
+        "digits": "persian"
+      }
+    },
+    {
+      "question": "برای اندازه‌گیری دور یک باغچه، چه چیزی را حساب می‌کنیم؟",
+      "options": [
+        "مساحت",
+        "محیط",
+        "حجم",
+        "وزن"
+      ],
+      "answer": 1,
+      "explanation": "اندازهٔ دور شکل، محیط نام دارد.",
+      "section": "محیط",
+      "questionNumber": 8,
+      "layout": {
+        "direction": "ltr",
+        "optionNumberPosition": "left",
+        "answerPosition": "right",
+        "digits": "persian"
+      }
+    },
+    {
+      "question": "اگر ضلع مربع ۴ سانتی‌متر باشد، مجموع طول چهار ضلع چند است؟",
+      "options": [
+        "۸",
+        "۱۲",
+        "۱۶",
+        "۲۰"
+      ],
+      "answer": 2,
+      "explanation": "۴+۴+۴+۴=۱۶ سانتی‌متر.",
+      "section": "محیط",
+      "questionNumber": 9,
+      "layout": {
+        "direction": "ltr",
+        "optionNumberPosition": "left",
+        "answerPosition": "right",
+        "digits": "persian"
+      }
+    },
+    {
+      "question": "محیط مثلثی با ضلع‌های ۳، ۴ و ۵ سانتی‌متر چقدر است؟",
+      "options": [
+        "۷",
+        "۹",
+        "۱۲",
+        "۱۵"
+      ],
+      "answer": 2,
+      "explanation": "۳+۴+۵=۱۲ سانتی‌متر.",
+      "section": "محیط",
+      "questionNumber": 10,
+      "layout": {
+        "direction": "ltr",
+        "optionNumberPosition": "left",
+        "answerPosition": "right",
+        "digits": "persian"
+      }
+    },
+    {
+      "question": "کدام شکل سطح بیشتری دارد؟",
+      "options": [
+        "شکل پوشیده‌شده با مربع‌های واحد بیشتر",
+        "شکلی با محیط کمتر همیشه",
+        "شکلی با ضلع کوتاه‌تر",
+        "همیشه دایره"
+      ],
+      "answer": 0,
+      "explanation": "تعداد مربع‌های واحد پوشانندهٔ شکل، اندازهٔ سطح را نشان می‌دهد.",
+      "section": "اندازهٔ سطح",
+      "questionNumber": 11,
+      "layout": {
+        "direction": "ltr",
+        "optionNumberPosition": "left",
+        "answerPosition": "right",
+        "digits": "persian"
+      }
+    },
+    {
+      "question": "اگر یک شکل با ۱۲ مربع واحد پوشیده شود، اندازهٔ سطح آن چند واحد مربع است؟",
+      "options": [
+        "۶",
+        "۱۰",
+        "۱۲",
+        "۲۴"
+      ],
+      "answer": 2,
+      "explanation": "تعداد مربع‌های واحد ۱۲ است.",
+      "section": "اندازهٔ سطح",
+      "questionNumber": 12,
+      "layout": {
+        "direction": "ltr",
+        "optionNumberPosition": "left",
+        "answerPosition": "right",
+        "digits": "persian"
+      }
+    },
+    {
+      "question": "برای مقایسهٔ سطح دو شکل نامنظم، کدام روش مناسب است؟",
+      "options": [
+        "شمردن مربع‌های واحد",
+        "اندازه‌گیری وزن",
+        "شمردن گوشه‌ها",
+        "مقایسهٔ رنگ"
+      ],
+      "answer": 0,
+      "explanation": "با پوشاندن شکل‌ها و شمردن مربع‌های واحد، سطح مقایسه می‌شود.",
+      "section": "اندازهٔ سطح",
+      "questionNumber": 13,
+      "layout": {
+        "direction": "ltr",
+        "optionNumberPosition": "left",
+        "answerPosition": "right",
+        "digits": "persian"
+      }
+    },
+    {
+      "question": "اگر سطحی با ۴ ردیف و در هر ردیف ۳ مربع پوشیده شود، چند مربع لازم است؟",
+      "options": [
+        "۷",
+        "۹",
+        "۱۲",
+        "۱۵"
+      ],
+      "answer": 2,
+      "explanation": "۴×۳=۱۲ مربع واحد.",
+      "section": "اندازهٔ سطح",
+      "questionNumber": 14,
+      "layout": {
+        "direction": "ltr",
+        "optionNumberPosition": "left",
+        "answerPosition": "right",
+        "digits": "persian"
+      }
+    },
+    {
+      "question": "کدام عبارت دربارهٔ محیط و مساحت درست است؟",
+      "options": [
+        "هر دو یک معنا دارند",
+        "محیط دور شکل و مساحت اندازهٔ سطح آن است",
+        "مساحت دور شکل است",
+        "محیط تعداد مربع‌های داخل شکل است"
+      ],
+      "answer": 1,
+      "explanation": "محیط مرز بیرونی و مساحت مقدار سطح داخل شکل است.",
+      "section": "اندازهٔ سطح",
+      "questionNumber": 15,
+      "layout": {
+        "direction": "ltr",
+        "optionNumberPosition": "left",
+        "answerPosition": "right",
+        "digits": "persian"
+      }
+    },
+    {
+      "question": "واحد مناسب برای اندازه‌گیری سطح دفتر کدام است؟",
+      "options": [
+        "سانتی‌متر مربع",
+        "کیلوگرم",
+        "لیتر",
+        "ساعت"
+      ],
+      "answer": 0,
+      "explanation": "سطح دفتر را می‌توان با سانتی‌متر مربع اندازه گرفت.",
+      "section": "واحد اندازه‌گیری سطح",
+      "questionNumber": 16,
+      "layout": {
+        "direction": "ltr",
+        "optionNumberPosition": "left",
+        "answerPosition": "right",
+        "digits": "persian"
+      }
+    },
+    {
+      "question": "مساحت مستطیلی با ۴ ردیف و ۵ ستون مربع واحد چند واحد مربع است؟",
+      "options": [
+        "۹",
+        "۱۵",
+        "۲۰",
+        "۲۵"
+      ],
+      "answer": 2,
+      "explanation": "۴×۵=۲۰ مربع واحد.",
+      "section": "واحد اندازه‌گیری سطح",
+      "questionNumber": 17,
+      "layout": {
+        "direction": "ltr",
+        "optionNumberPosition": "left",
+        "answerPosition": "right",
+        "digits": "persian"
+      }
+    },
+    {
+      "question": "اگر هر مربع کوچک یک سانتی‌متر مربع باشد، ۶ مربع کنار هم چه مساحتی دارند؟",
+      "options": [
+        "۳",
+        "۵",
+        "۶",
+        "۱۲"
+      ],
+      "answer": 2,
+      "explanation": "۶ مربع واحد برابر ۶ سانتی‌متر مربع است.",
+      "section": "واحد اندازه‌گیری سطح",
+      "questionNumber": 18,
+      "layout": {
+        "direction": "ltr",
+        "optionNumberPosition": "left",
+        "answerPosition": "right",
+        "digits": "persian"
+      }
+    },
+    {
+      "question": "کدام واحد برای سطح زمین یک اتاق مناسب‌تر است؟",
+      "options": [
+        "متر مربع",
+        "میلی‌لیتر",
+        "گرم",
+        "دقیقه"
+      ],
+      "answer": 0,
+      "explanation": "برای سطح بزرگ‌تر مانند کف اتاق از متر مربع استفاده می‌شود.",
+      "section": "واحد اندازه‌گیری سطح",
+      "questionNumber": 19,
+      "layout": {
+        "direction": "ltr",
+        "optionNumberPosition": "left",
+        "answerPosition": "right",
+        "digits": "persian"
+      }
+    },
+    {
+      "question": "مستطیلی ۳ سانتی‌متر طول و ۲ سانتی‌متر عرض دارد. مساحت آن چند سانتی‌متر مربع است؟",
+      "options": [
+        "۵",
+        "۶",
+        "۸",
+        "۱۰"
+      ],
+      "answer": 1,
+      "explanation": "۳×۲=۶ سانتی‌متر مربع.",
+      "section": "واحد اندازه‌گیری سطح",
+      "questionNumber": 20,
+      "layout": {
+        "direction": "ltr",
+        "optionNumberPosition": "left",
+        "answerPosition": "right",
+        "digits": "persian"
+      }
+    }
+  ]
+}

@@ -1,0 +1,407 @@
+{
+  "book": "ریاضی",
+  "chapterNumber": 2,
+  "title": "فصل ۲: عددهای چهاررقمی",
+  "source": "بر اساس عنوان‌ها، فعالیت‌ها و مهارت‌های متن کتاب ریاضی پایه سوم؛ سؤال‌ها تألیفی و مفهومی هستند.",
+  "status": "پیش‌نویس آزمون؛ نیازمند بازبینی نهایی آموزگار",
+  "sections": [
+    {
+      "sectionNumber": 1,
+      "title": "معرفی عدد هزار"
+    },
+    {
+      "sectionNumber": 2,
+      "title": "ارزش مکانی"
+    },
+    {
+      "sectionNumber": 3,
+      "title": "ارزش پول"
+    },
+    {
+      "sectionNumber": 4,
+      "title": "تقریب اعداد"
+    }
+  ],
+  "quiz": [
+    {
+      "question": "عدد هزار چند رقم دارد؟",
+      "options": [
+        "۲",
+        "۳",
+        "۴",
+        "۵"
+      ],
+      "answer": 2,
+      "explanation": "عدد ۱۰۰۰ چهاررقمی است.",
+      "section": "معرفی عدد هزار",
+      "questionNumber": 1,
+      "layout": {
+        "direction": "ltr",
+        "optionNumberPosition": "left",
+        "answerPosition": "right",
+        "digits": "persian"
+      }
+    },
+    {
+      "question": "کدام عدد برابر با یک هزار است؟",
+      "options": [
+        "۱۰۰",
+        "۱۰۰۰",
+        "۱۰٬۰۰۰",
+        "۱۰"
+      ],
+      "answer": 1,
+      "explanation": "یک هزار با ۱ و سه صفر نوشته می‌شود.",
+      "section": "معرفی عدد هزار",
+      "questionNumber": 2,
+      "layout": {
+        "direction": "ltr",
+        "optionNumberPosition": "left",
+        "answerPosition": "right",
+        "digits": "persian"
+      }
+    },
+    {
+      "question": "۹۹۹ را یک واحد زیاد کنیم، چه عددی به دست می‌آید؟",
+      "options": [
+        "۹۹۸",
+        "۹۹۹",
+        "۱۰۰۰",
+        "۱۰۱۰"
+      ],
+      "answer": 2,
+      "explanation": "۹۹۹ + ۱ = ۱۰۰۰.",
+      "section": "معرفی عدد هزار",
+      "questionNumber": 3,
+      "layout": {
+        "direction": "ltr",
+        "optionNumberPosition": "left",
+        "answerPosition": "right",
+        "digits": "persian"
+      }
+    },
+    {
+      "question": "کدام عدد از ۱۰۰۰ بزرگ‌تر است؟",
+      "options": [
+        "۹۹۸",
+        "۹۹۹",
+        "۱۰۰۱",
+        "۹۹۰"
+      ],
+      "answer": 2,
+      "explanation": "۱۰۰۱ یک واحد بیشتر از ۱۰۰۰ است.",
+      "section": "معرفی عدد هزار",
+      "questionNumber": 4,
+      "layout": {
+        "direction": "ltr",
+        "optionNumberPosition": "left",
+        "answerPosition": "right",
+        "digits": "persian"
+      }
+    },
+    {
+      "question": "هزار تا یکی برابر با چند تا صدتایی است؟",
+      "options": [
+        "۵",
+        "۱۰",
+        "۱۰۰",
+        "۱۰۰۰"
+      ],
+      "answer": 1,
+      "explanation": "۱۰ صدتایی برابر ۱۰۰۰ است.",
+      "section": "معرفی عدد هزار",
+      "questionNumber": 5,
+      "layout": {
+        "direction": "ltr",
+        "optionNumberPosition": "left",
+        "answerPosition": "right",
+        "digits": "persian"
+      }
+    },
+    {
+      "question": "در عدد ۳۴۲۷، رقم ۴ در چه مرتبه‌ای است؟",
+      "options": [
+        "یکان",
+        "دهگان",
+        "صدگان",
+        "هزارگان"
+      ],
+      "answer": 2,
+      "explanation": "۴ در مرتبهٔ صدگان قرار دارد.",
+      "section": "ارزش مکانی",
+      "questionNumber": 6,
+      "layout": {
+        "direction": "ltr",
+        "optionNumberPosition": "left",
+        "answerPosition": "right",
+        "digits": "persian"
+      }
+    },
+    {
+      "question": "ارزش رقم ۶ در عدد ۵۶۲۱ چیست؟",
+      "options": [
+        "۶",
+        "۶۰",
+        "۶۰۰",
+        "۶۰۰۰"
+      ],
+      "answer": 2,
+      "explanation": "رقم ۶ در مرتبهٔ صدگان است؛ ارزش آن ۶۰۰ است.",
+      "section": "ارزش مکانی",
+      "questionNumber": 7,
+      "layout": {
+        "direction": "ltr",
+        "optionNumberPosition": "left",
+        "answerPosition": "right",
+        "digits": "persian"
+      }
+    },
+    {
+      "question": "عدد ۲۰۰۰ + ۳۰۰ + ۴۰ + ۵ کدام است؟",
+      "options": [
+        "۲۳۴۵",
+        "۲۰۳۴۵",
+        "۲۳۴۰",
+        "۲۳۵۴"
+      ],
+      "answer": 0,
+      "explanation": "با کنار هم گذاشتن ارزش مکانی‌ها عدد ۲۳۴۵ ساخته می‌شود.",
+      "section": "ارزش مکانی",
+      "questionNumber": 8,
+      "layout": {
+        "direction": "ltr",
+        "optionNumberPosition": "left",
+        "answerPosition": "right",
+        "digits": "persian"
+      }
+    },
+    {
+      "question": "در عدد ۷۰۸۲ کدام مرتبه صفر است؟",
+      "options": [
+        "هزارگان",
+        "صدگان",
+        "دهگان",
+        "یکان"
+      ],
+      "answer": 1,
+      "explanation": "رقم صدگان در این عدد صفر است.",
+      "section": "ارزش مکانی",
+      "questionNumber": 9,
+      "layout": {
+        "direction": "ltr",
+        "optionNumberPosition": "left",
+        "answerPosition": "right",
+        "digits": "persian"
+      }
+    },
+    {
+      "question": "بزرگ‌ترین رقم در مرتبهٔ هزارگانِ عدد ۴۹۱۶ کدام رقم است؟",
+      "options": [
+        "۴",
+        "۹",
+        "۱",
+        "۶"
+      ],
+      "answer": 0,
+      "explanation": "رقم هزارگان ۴ است.",
+      "section": "ارزش مکانی",
+      "questionNumber": 10,
+      "layout": {
+        "direction": "ltr",
+        "optionNumberPosition": "left",
+        "answerPosition": "right",
+        "digits": "persian"
+      }
+    },
+    {
+      "question": "سه اسکناس ۱۰۰۰ تومانی روی هم چند تومان می‌شود؟",
+      "options": [
+        "۲۰۰۰",
+        "۲۵۰۰",
+        "۳۰۰۰",
+        "۴۰۰۰"
+      ],
+      "answer": 2,
+      "explanation": "۳×۱۰۰۰=۳۰۰۰ تومان.",
+      "section": "ارزش پول",
+      "questionNumber": 11,
+      "layout": {
+        "direction": "ltr",
+        "optionNumberPosition": "left",
+        "answerPosition": "right",
+        "digits": "persian"
+      }
+    },
+    {
+      "question": "قیمت یک دفتر ۲۵۰۰ تومان است. با ۵۰۰۰ تومان چند تومان باقی می‌ماند؟",
+      "options": [
+        "۱۵۰۰",
+        "۲۰۰۰",
+        "۲۵۰۰",
+        "۳۰۰۰"
+      ],
+      "answer": 2,
+      "explanation": "۵۰۰۰−۲۵۰۰=۲۵۰۰ تومان.",
+      "section": "ارزش پول",
+      "questionNumber": 12,
+      "layout": {
+        "direction": "ltr",
+        "optionNumberPosition": "left",
+        "answerPosition": "right",
+        "digits": "persian"
+      }
+    },
+    {
+      "question": "دو سکهٔ ۵۰۰ تومانی و یک اسکناس ۱۰۰۰ تومانی روی هم چقدر است؟",
+      "options": [
+        "۱۰۰۰",
+        "۱۵۰۰",
+        "۲۰۰۰",
+        "۲۵۰۰"
+      ],
+      "answer": 2,
+      "explanation": "۵۰۰+۵۰۰+۱۰۰۰=۲۰۰۰ تومان.",
+      "section": "ارزش پول",
+      "questionNumber": 13,
+      "layout": {
+        "direction": "ltr",
+        "optionNumberPosition": "left",
+        "answerPosition": "right",
+        "digits": "persian"
+      }
+    },
+    {
+      "question": "اگر ۴ مداد هرکدام ۱۰۰۰ تومان باشد، هزینهٔ خرید چقدر است؟",
+      "options": [
+        "۲۰۰۰",
+        "۳۰۰۰",
+        "۴۰۰۰",
+        "۵۰۰۰"
+      ],
+      "answer": 2,
+      "explanation": "۴×۱۰۰۰=۴۰۰۰ تومان.",
+      "section": "ارزش پول",
+      "questionNumber": 14,
+      "layout": {
+        "direction": "ltr",
+        "optionNumberPosition": "left",
+        "answerPosition": "right",
+        "digits": "persian"
+      }
+    },
+    {
+      "question": "برای پرداخت ۳۵۰۰ تومان، کدام ترکیب دقیق است؟",
+      "options": [
+        "۳×۱۰۰۰ + ۵۰۰",
+        "۲×۱۰۰۰ + ۵۰۰",
+        "۴×۱۰۰۰",
+        "۳×۵۰۰"
+      ],
+      "answer": 0,
+      "explanation": "سه هزار و پانصد از سه هزار به‌علاوهٔ پانصد ساخته می‌شود.",
+      "section": "ارزش پول",
+      "questionNumber": 15,
+      "layout": {
+        "direction": "ltr",
+        "optionNumberPosition": "left",
+        "answerPosition": "right",
+        "digits": "persian"
+      }
+    },
+    {
+      "question": "عدد ۴۶ را به نزدیک‌ترین دهگان تقریب بزنید.",
+      "options": [
+        "۴۰",
+        "۴۵",
+        "۵۰",
+        "۶۰"
+      ],
+      "answer": 2,
+      "explanation": "یکان ۶ است؛ به دهگان بالاتر یعنی ۵۰ گرد می‌شود.",
+      "section": "تقریب اعداد",
+      "questionNumber": 16,
+      "layout": {
+        "direction": "ltr",
+        "optionNumberPosition": "left",
+        "answerPosition": "right",
+        "digits": "persian"
+      }
+    },
+    {
+      "question": "عدد ۱۲۴ را به نزدیک‌ترین صدگان تقریب بزنید.",
+      "options": [
+        "۱۰۰",
+        "۱۲۰",
+        "۲۰۰",
+        "۳۰۰"
+      ],
+      "answer": 0,
+      "explanation": "دهگان ۲ است؛ به ۱۰۰ نزدیک‌تر است.",
+      "section": "تقریب اعداد",
+      "questionNumber": 17,
+      "layout": {
+        "direction": "ltr",
+        "optionNumberPosition": "left",
+        "answerPosition": "right",
+        "digits": "persian"
+      }
+    },
+    {
+      "question": "کدام عدد به ۳۰۰ نزدیک‌تر است؟",
+      "options": [
+        "۲۵۰",
+        "۲۹۰",
+        "۳۶۰",
+        "۴۰۰"
+      ],
+      "answer": 1,
+      "explanation": "۲۹۰ فقط ۱۰ واحد با ۳۰۰ فاصله دارد.",
+      "section": "تقریب اعداد",
+      "questionNumber": 18,
+      "layout": {
+        "direction": "ltr",
+        "optionNumberPosition": "left",
+        "answerPosition": "right",
+        "digits": "persian"
+      }
+    },
+    {
+      "question": "عدد ۶۷۸ به نزدیک‌ترین دهگان تقریباً چند است؟",
+      "options": [
+        "۶۷۰",
+        "۶۸۰",
+        "۷۰۰",
+        "۶۰۰"
+      ],
+      "answer": 1,
+      "explanation": "یکان ۸ است؛ دهگان به ۸۰ افزایش می‌یابد.",
+      "section": "تقریب اعداد",
+      "questionNumber": 19,
+      "layout": {
+        "direction": "ltr",
+        "optionNumberPosition": "left",
+        "answerPosition": "right",
+        "digits": "persian"
+      }
+    },
+    {
+      "question": "برای برآورد ۱۹۸ + ۳۰۲، کدام تقریب مناسب‌تر است؟",
+      "options": [
+        "۱۰۰ + ۲۰۰",
+        "۲۰۰ + ۳۰۰",
+        "۳۰۰ + ۴۰۰",
+        "۱۰۰ + ۴۰۰"
+      ],
+      "answer": 1,
+      "explanation": "۱۹۸ تقریباً ۲۰۰ و ۳۰۲ تقریباً ۳۰۰ است؛ مجموع حدود ۵۰۰ می‌شود.",
+      "section": "تقریب اعداد",
+      "questionNumber": 20,
+      "layout": {
+        "direction": "ltr",
+        "optionNumberPosition": "left",
+        "answerPosition": "right",
+        "digits": "persian"
+      }
+    }
+  ]
+}

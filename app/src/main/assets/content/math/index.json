@@ -1,0 +1,51 @@
+{
+  "book": "ریاضی",
+  "grade": 3,
+  "chapterCount": 8,
+  "sectionCount": 32,
+  "questionCount": 160,
+  "questionsPerSection": 5,
+  "format": "چهارگزینه‌ای؛ پاسخ صحیح و توضیح",
+  "mathLayout": {
+    "direction": "ltr",
+    "digits": "persian",
+    "optionNumberPosition": "left",
+    "answerPosition": "right",
+    "subtractionAndDivision": "عدد بزرگ‌تر ابتدا نمایش داده شود"
+  },
+  "chapters": [
+    {
+      "chapterNumber": 1,
+      "title": "فصل ۱: الگوها"
+    },
+    {
+      "chapterNumber": 2,
+      "title": "فصل ۲: عددهای چهاررقمی"
+    },
+    {
+      "chapterNumber": 3,
+      "title": "فصل ۳: عددهای کسری"
+    },
+    {
+      "chapterNumber": 4,
+      "title": "فصل ۴: ضرب و تقسیم"
+    },
+    {
+      "chapterNumber": 5,
+      "title": "فصل ۵: محیط و مساحت"
+    },
+    {
+      "chapterNumber": 6,
+      "title": "فصل ۶: جمع و تفریق"
+    },
+    {
+      "chapterNumber": 7,
+      "title": "فصل ۷: آمار و احتمال"
+    },
+    {
+      "chapterNumber": 8,
+      "title": "فصل ۸: ضرب عددها"
+    }
+  ],
+  "status": "پیش‌نویس کامل محتوایی؛ پیش از انتشار نهایی نیازمند بازبینی آموزگار"
+}
