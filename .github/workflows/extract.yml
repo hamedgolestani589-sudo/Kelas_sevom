@@ -53,7 +53,7 @@ jobs:
           mkdir -p extracted
           unzip -o kelas_sevom_tests.zip -d extracted
 
-          PROJECT_FILE=$(find extracted -name settings.gradle.kts -print -quit)
+          PROJECT_FILE=$(find extracted -type f -name settings.gradle.kts -print -quit)
 
           if [ -z "$PROJECT_FILE" ]; then
             echo "Android project files not found!"
@@ -62,20 +62,29 @@ jobs:
 
           PROJECT_DIR=$(dirname "$PROJECT_FILE")
 
-          cp -a "$PROJECT_DIR"/. .
+          rsync -a \
+            --exclude='.github' \
+            --exclude='.git' \
+            "$PROJECT_DIR"/ ./
 
           rm -rf extracted
           rm -f kelas_sevom_tests.zip
 
       - name: Save project files
         run: |
+          set -e
+
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
           git add -A
 
+          if [ -d "app/src/main/assets" ]; then
+            git add -f app/src/main/assets
+          fi
+
           if ! git diff --cached --quiet; then
-            git commit -m "Import Android project and tests"
+            git commit -m "Import Android project and content"
             git push
           else
             echo "No changes to save"
