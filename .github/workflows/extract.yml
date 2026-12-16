@@ -18,12 +18,40 @@ jobs:
       - name: Get repository
         uses: actions/checkout@v4
 
+      - name: Download ZIP from Release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -e
+
+          API_URL="https://api.github.com/repos/${GITHUB_REPOSITORY}/releases/tags/v1.0"
+
+          ASSET_URL=$(curl -fsSL \
+            -H "Authorization: Bearer $GH_TOKEN" \
+            -H "Accept: application/vnd.github+json" \
+            "$API_URL" |
+            jq -r '.assets[] | select(.name == "kelas_sevom_tests.zip") | .url' |
+            head -n 1)
+
+          if [ -z "$ASSET_URL" ] || [ "$ASSET_URL" = "null" ]; then
+            echo "Release asset not found!"
+            exit 1
+          fi
+
+          curl -fL \
+            -H "Authorization: Bearer $GH_TOKEN" \
+            -H "Accept: application/octet-stream" \
+            "$ASSET_URL" \
+            -o kelas_sevom_tests.zip
+
+          unzip -t kelas_sevom_tests.zip
+
       - name: Extract project
         run: |
           set -e
 
           mkdir -p extracted
-          unzip -o kelas_sevom_android_project.zip -d extracted
+          unzip -o kelas_sevom_tests.zip -d extracted
 
           PROJECT_FILE=$(find extracted -name settings.gradle.kts -print -quit)
 
@@ -33,10 +61,11 @@ jobs:
           fi
 
           PROJECT_DIR=$(dirname "$PROJECT_FILE")
+
           cp -a "$PROJECT_DIR"/. .
 
           rm -rf extracted
-          rm -f kelas_sevom_android_project.zip kelas-sevom-final.zip
+          rm -f kelas_sevom_tests.zip
 
       - name: Save project files
         run: |
@@ -44,10 +73,9 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
           git add -A
-          git reset -- .github/workflows/build-apk.yml
 
           if ! git diff --cached --quiet; then
-            git commit -m "Extract Android project files"
+            git commit -m "Import Android project and tests"
             git push
           else
             echo "No changes to save"
